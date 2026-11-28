@@ -4,7 +4,7 @@ import AxeBuilder from '@axe-core/playwright';
 for (const width of [1440,768,390,320]) {
  test(`Responsive pages and accessibility at ${width}px`, async ({page}) => {
   await page.setViewportSize({width, height:1000});
-  for (const path of ['/','/learn/','/part107/','/part107/airspace/','/resources/airspace-video/','/library/','/teachers/','/downloads/','/videos/','/uas/trainer-airplane/','/uas/fixed-wing-research/','/electronics/','/resources/transmitter-v4-pcb/','/resources/flight-controller-v4-pcb/','/resources/receiver-v5-pcb/','/resources/transmitter-case/','/resources/trainer-bench-test-cradle/','/resources/remote-aircraft-textbook/','/resources/trainer-tpu-parts/','/resources/flight-lab-rc/','/resources/flight-lab-rc-setup-video/','/resources/transmitter-configurator/','/resources/atis-captioned-video/','/resources/fixed-wing-launch-video/','/resources/mission-planner-video/','/resources/qgroundcontrol-mission-video/','/resources/spektrum-model-setup-video/','/resources/regulations-video/','/resources/weather-activity/','/resources/yellowstone-guide/','/about/','/science/','/project/','/radiosondes/']) {
+  for (const path of ['/','/learn/','/part107/','/part107/airspace/','/resources/airspace-video/','/library/','/teachers/','/downloads/','/videos/','/uas/trainer-airplane/','/uas/fixed-wing-research/','/electronics/','/resources/transmitter-v4-pcb/','/resources/flight-controller-v4-pcb/','/resources/receiver-v5-pcb/','/resources/transmitter-case/','/resources/trainer-bench-test-cradle/','/resources/remote-aircraft-textbook/','/resources/trainer-tpu-parts/','/resources/trainer-step-parts/','/resources/flight-lab-rc/','/resources/flight-lab-rc-setup-video/','/resources/transmitter-configurator/','/resources/atis-captioned-video/','/resources/fixed-wing-launch-video/','/resources/mission-planner-video/','/resources/qgroundcontrol-mission-video/','/resources/spektrum-model-setup-video/','/resources/regulations-video/','/resources/weather-activity/','/resources/yellowstone-guide/','/about/','/science/','/project/','/radiosondes/']) {
    await page.goto(path);
    await expect(page.locator('h1')).toHaveCount(1);
    expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth+1)).toBeTruthy();
@@ -15,10 +15,10 @@ for (const width of [1440,768,390,320]) {
 }
 test('Filter combinations, empty state, clear, and shareable query', async({page})=>{
  await page.goto('/library/?topic=fabrication');
- await expect(page.locator('[data-resource]:visible')).toHaveCount(12);
+ await expect(page.locator('[data-resource]:visible')).toHaveCount(13);
  await expect(page.locator('[data-resource]:visible').filter({hasText:'Sensor Mount'})).toHaveCount(1);
  await page.getByRole('button',{name:'Clear filters'}).click();
- await expect(page.locator('[data-resource]:visible')).toHaveCount(112);
+ await expect(page.locator('[data-resource]:visible')).toHaveCount(113);
  await page.getByLabel('Search this collection').fill('PurpleAir');
  await expect(page.locator('[data-resource]:visible')).toHaveCount(1);
  await page.getByLabel('Audience',{exact:true}).selectOption('Pod Leads');
@@ -26,7 +26,7 @@ test('Filter combinations, empty state, clear, and shareable query', async({page
  await page.getByLabel('Type',{exact:true}).selectOption('Book');
  await expect(page.locator('[data-empty]')).toBeVisible();
  await page.getByRole('button',{name:'Clear filters'}).click();
- await expect(page.locator('[data-resource]:visible')).toHaveCount(112);
+ await expect(page.locator('[data-resource]:visible')).toHaveCount(113);
 });
 test('Site search resolves the requested example terms',async({page})=>{
  for(const term of ['airspace','PurpleAir','STL','Part 107','balloon tracking','PM2.5','wildfire smoke','radiosondes','pod leads']) {
@@ -83,7 +83,7 @@ test('No fabricated files or unsolicited YouTube embeds', async({page})=>{
 });
 test('Pages and resource links remain usable without JavaScript',async({browser})=>{
  const context=await browser.newContext({javaScriptEnabled:false});const page=await context.newPage();
- await page.goto('http://127.0.0.1:8081/library/');await expect(page.locator('[data-resource]')).toHaveCount(112);
+ await page.goto('http://127.0.0.1:8081/library/');await expect(page.locator('[data-resource]')).toHaveCount(113);
  await page.getByRole('link',{name:'Airspace Student Worksheet',exact:true}).click();
  await expect(page.locator('h1')).toHaveText('Airspace Student Worksheet');await context.close();
 });
@@ -99,6 +99,12 @@ test('Imported books, slides, and project parts link to actual files',async({pag
  }
  await page.goto('/resources/trainer-tpu-parts/');
  await expect(page.getByRole('link',{name:/^Download STL/})).toHaveCount(3);
+ await page.goto('/resources/trainer-step-parts/');
+ const step=page.getByRole('link',{name:/^Download STEP/});
+ await expect(step).toHaveCount(16);
+ const stepFile=await request.get(await step.first().getAttribute('href'),{headers:{Range:'bytes=0-12'}});
+ expect(stepFile.ok()).toBeTruthy();
+ expect((await stepFile.body()).subarray(0,13).toString()).toBe('ISO-10303-21;');
  await page.goto('/uas/trainer-airplane/');
  await page.getByRole('link',{name:'ASCEND Trainer Airplane Build Instructions',exact:true}).click();
  await expect(page.locator('#files')).toHaveCount(0);
@@ -114,9 +120,9 @@ test('Web resources are discoverable by subject, platform, and activity without 
  await expect(page.getByRole('heading',{name:'Attribution & review'})).toBeVisible();
  await expect(page.getByRole('button',{name:'Open resource'})).toHaveCount(0);
  await page.goto('/library/?platform=Fixed-Wing+UAS&activity=Building+%26+Integration');
- await expect(page.locator('[data-resource]:visible')).toHaveCount(16);
+ await expect(page.locator('[data-resource]:visible')).toHaveCount(17);
  await page.getByRole('button',{name:'Clear filters'}).click();
- await expect(page.locator('[data-resource]:visible')).toHaveCount(112);
+ await expect(page.locator('[data-resource]:visible')).toHaveCount(113);
 });
 
 test('New Part 107 activities and YELLOWSTONE documents have readable PDFs and native files', async({page,request})=>{

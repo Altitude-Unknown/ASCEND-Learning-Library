@@ -611,6 +611,7 @@
         "slug": "cad-files",
         "resourceIds": [
           "trainer-fusion-parts",
+          "trainer-step-parts",
           "research-fusion-assembly"
         ]
       },

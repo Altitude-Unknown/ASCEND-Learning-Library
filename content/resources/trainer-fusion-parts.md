@@ -35,6 +35,7 @@ related:
 - trainer-tpu-parts
 - trainer-petg-parts
 - trainer-bench-test-cradle
+- trainer-step-parts
 delivery: download
 origin: contributed
 subjects:
@@ -47,7 +48,7 @@ platforms:
 
 ## About these files
 
-These are the editable Autodesk Fusion designs behind the trainer's printed parts. Open them in Fusion to change a part, then export a new STL for printing. If you only want to print the parts as designed, use the ready-made [64D TPU](/resources/trainer-tpu-parts/) and [PETG](/resources/trainer-petg-parts/) STL files instead.
+These are the editable Autodesk Fusion designs behind the trainer's printed parts. Open them in Fusion to change a part, then export a new STL for printing. If you only want to print the parts as designed, use the ready-made [64D TPU](/resources/trainer-tpu-parts/) and [PETG](/resources/trainer-petg-parts/) STL files instead. If your team uses a CAD program other than Fusion, download the [STEP part files](/resources/trainer-step-parts/).
 
 - **Fuselage, lid, and nose:** the fuselage (`Fuselag.f3z` archive), the fuselage lid, and the nose (`Nose.f3z` archive).
 - **Motor and servos:** the motor mount and nut, the servo mount, and the control horn.

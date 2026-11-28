@@ -39,6 +39,10 @@ The contributor exported every trainer part from the current Fusion designs (`AS
 
 The textbook's Landing Gear and both 2 mm plywood clip cards now link to the 64D TPU parts. The library now has 116 material records.
 
+## Trainer STEP part files — November 28
+
+Added 16 STEP exports of the trainer's printed parts under `ASCEND-Materials/RC-Airplanes/Trainer-Airplane/STEP_Parts/`, so teams using CAD programs other than Fusion can edit them. The contributor exported them from the current Fusion designs on November 28. They are AP214 solids in millimeters, with blank author and organization fields. All are under the Pages limit (2.3 MiB total) and hosted directly. `scripts/import-materials.py` now accepts `.step` files. Resource: `/resources/trainer-step-parts/`, listed under CAD & Fabrication > CAD Files and linked from the trainer project page and the Fusion, PETG and TPU part pages. The library now has 125 material records.
+
 ## RC Receiver V5 PCB — November 16
 
 Added the ASCEND RC receiver V5 design kit from `ASCEND-Materials/ECAD/Receiver-V5/`: Fusion design (`Receiver.f3z`, 17.8 MiB), schematic (`Rx-Rev-1.sch`), board (`Receiver.brd`) and the v233 manufacturing ZIP. All four files are under the Pages limit and hosted directly. Resource: `/resources/receiver-v5-pcb/`, listed under Electronic Designs > RC Receiver (new) and UAS > Electronics. The contributor's BOM is held back until a build sheet with part numbers is ready, so the page says the BOM is coming soon.

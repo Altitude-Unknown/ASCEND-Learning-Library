@@ -37,6 +37,6 @@ Three trainer parts printed in 64D TPU, the flexible filament used where a part 
 - **Nose:** `Nose.stl`.
 - **Servo mount:** `Servo.stl`.
 
-The trainer's other printed parts, including the fuselage lid and the tail clips, are printed in [PETG](/resources/trainer-petg-parts/). Editable versions of every part are in the [Fusion part designs](/resources/trainer-fusion-parts/).
+The trainer's other printed parts, including the fuselage lid and the tail clips, are printed in [PETG](/resources/trainer-petg-parts/). Editable versions of every part are in the [Fusion part designs](/resources/trainer-fusion-parts/) and, for other CAD programs, the [STEP part files](/resources/trainer-step-parts/).
 
 The trainer parts were updated to the current designs on November 14, 2026. The earlier canopies, stretched fuselage, servo brackets, landing gear and 2 mm plywood tail clips were retired. These downloads preserve the original file contents and filenames. Visit the [aircraft project page](/uas/trainer-airplane/) for the related components.
