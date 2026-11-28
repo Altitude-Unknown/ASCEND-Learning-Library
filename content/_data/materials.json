@@ -682,6 +682,17 @@
     "publicUrl": ""
   },
   {
+    "id": "rc-airplanes-trainer-airplane-fusion-parts-motor-mount-nut-wrench",
+    "source": "RC-Airplanes/Trainer-Airplane/Fusion_Parts/motor-mount-nut-wrench.f3d",
+    "filename": "motor-mount-nut-wrench.f3d",
+    "format": "F3D",
+    "bytes": 988762,
+    "sha256": "e0ebb87ba3d5239cddc2100eb3e9940ff28a4e3bff9b312f7c984f3356c340a9",
+    "localPath": "downloads/imported/rc-airplanes-trainer-airplane-fusion-parts-motor-mount-nut-wrench.f3d",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
     "id": "rc-airplanes-trainer-airplane-fusion-parts-motor-mount-nut",
     "source": "RC-Airplanes/Trainer-Airplane/Fusion_Parts/motor-mount-nut.f3d",
     "filename": "motor-mount-nut.f3d",
@@ -810,6 +821,17 @@
     "bytes": 19784,
     "sha256": "1f9e9cafc222d9e72b08325765e8b35a494ea4f2afb0abb64bd4234e44eb0f71",
     "localPath": "downloads/imported/rc-airplanes-trainer-airplane-petg-parts-empanage-clip-v-tail-30.stl",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
+    "id": "rc-airplanes-trainer-airplane-petg-parts-motor-mount-nut-wrench",
+    "source": "RC-Airplanes/Trainer-Airplane/PETG_Parts/motor-mount-nut-wrench.stl",
+    "filename": "motor-mount-nut-wrench.stl",
+    "format": "STL",
+    "bytes": 207784,
+    "sha256": "d5a90bf9857dedeca7f6c54b872d6c304f3a5c063d6247d7862110cf2721f0dc",
+    "localPath": "downloads/imported/rc-airplanes-trainer-airplane-petg-parts-motor-mount-nut-wrench.stl",
     "hostedLocally": true,
     "publicUrl": ""
   },
@@ -986,6 +1008,17 @@
     "bytes": 54093,
     "sha256": "46f45d9dc55becf71ccd241f42019f55ac2c8cff5182a0cb9a81746c6968156b",
     "localPath": "downloads/imported/rc-airplanes-trainer-airplane-step-parts-empanage-clip-v-tail-30.step",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
+    "id": "rc-airplanes-trainer-airplane-step-parts-motor-mount-nut-wrench",
+    "source": "RC-Airplanes/Trainer-Airplane/STEP_Parts/motor-mount-nut-wrench.step",
+    "filename": "motor-mount-nut-wrench.step",
+    "format": "STEP",
+    "bytes": 812636,
+    "sha256": "9fb6d3abeb4110027331f379285a5068d9b55fe862cd97ef3bad2c25cb038f35",
+    "localPath": "downloads/imported/rc-airplanes-trainer-airplane-step-parts-motor-mount-nut-wrench.step",
     "hostedLocally": true,
     "publicUrl": ""
   },

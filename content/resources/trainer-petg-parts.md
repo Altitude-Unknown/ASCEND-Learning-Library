@@ -1,8 +1,8 @@
 ---
 id: trainer-petg-parts
 title: Trainer Airplane — PETG Parts
-description: "Twelve files printed in PETG for the trainer airplane: the fuselage lid,
-  motor mount, control horn, wing support and clips, and tail clips."
+description: "Thirteen files printed in PETG for the trainer airplane: the fuselage lid,
+  motor mount and nut wrench, control horn, wing support and clips, and tail clips."
 topic: fabrication
 kind: CAD model
 status: Available
@@ -15,6 +15,7 @@ assetIds:
 - rc-airplanes-trainer-airplane-petg-parts-fuselage-lid
 - rc-airplanes-trainer-airplane-petg-parts-motor-mount
 - rc-airplanes-trainer-airplane-petg-parts-motor-mount-nut
+- rc-airplanes-trainer-airplane-petg-parts-motor-mount-nut-wrench
 - rc-airplanes-trainer-airplane-petg-parts-control-horn
 - rc-airplanes-trainer-airplane-petg-parts-wind-support-v2
 - rc-airplanes-trainer-airplane-petg-parts-wing-band-clip-front
@@ -24,7 +25,7 @@ assetIds:
 - rc-airplanes-trainer-airplane-petg-parts-empanage-clip-v-tail-30
 - rc-airplanes-trainer-airplane-petg-parts-empannage-clip-v-tail-45
 - rc-airplanes-trainer-airplane-petg-parts-empannage-clip-v-tail-45-foam
-updated: '2026-11-14'
+updated: '2026-11-28'
 format: STL
 related:
 - trainer-build-instructions
@@ -40,10 +41,10 @@ platforms:
 
 ## About these files
 
-Twelve trainer parts printed in PETG, the stiffer filament used for mounts and clips:
+Thirteen trainer parts printed in PETG, the stiffer filament used for mounts and clips:
 
 - **Fuselage lid:** `Fuselage-Lid.stl`.
-- **Motor and controls:** `motor-mount.stl`, `motor-mount-nut.stl` and `Control-horn.stl`.
+- **Motor and controls:** `motor-mount.stl`, `motor-mount-nut.stl`, `motor-mount-nut-wrench.stl` (a wrench for tightening the nut) and `Control-horn.stl`.
 - **Wing:** `wind-support-V2.stl` (wing support), `wing-band-clip-front.stl` and `Wind-band-clip-rear.stl`.
 - **Tail clips:** `empanage-clip-foam-tail.stl` (foam tail), `empanage-clip-3mm-ply.stl` (3 mm plywood tail), and the V-tail clips `empanage-clip-v-tail-30.stl` (30°), `Empannage-clip-v-tail-45.stl` (45°) and `Empannage-clip-v-tail-45-foam.stl` (45°, foam tail).
 

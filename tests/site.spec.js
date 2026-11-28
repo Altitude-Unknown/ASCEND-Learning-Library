@@ -101,7 +101,7 @@ test('Imported books, slides, and project parts link to actual files',async({pag
  await expect(page.getByRole('link',{name:/^Download STL/})).toHaveCount(3);
  await page.goto('/resources/trainer-step-parts/');
  const step=page.getByRole('link',{name:/^Download STEP/});
- await expect(step).toHaveCount(16);
+ await expect(step).toHaveCount(17);
  const stepFile=await request.get(await step.first().getAttribute('href'),{headers:{Range:'bytes=0-12'}});
  expect(stepFile.ok()).toBeTruthy();
  expect((await stepFile.body()).subarray(0,13).toString()).toBe('ISO-10303-21;');
