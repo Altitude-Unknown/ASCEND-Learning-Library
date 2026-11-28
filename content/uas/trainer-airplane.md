@@ -2,7 +2,7 @@
 layout: layouts/project.njk
 title: ASCEND Trainer Airplane
 description: Build the trainer with illustrated instructions, 64D TPU and PETG parts,
-  tail patterns, and editable Fusion designs.
+  tail patterns, and editable Fusion and STEP designs.
 permalink: /uas/trainer-airplane/
 resourceIds:
 - esc-programming-video
@@ -22,6 +22,7 @@ resourceIds:
 - trainer-petg-parts
 - trainer-dxf-patterns
 - trainer-fusion-parts
+- trainer-step-parts
 - trainer-bench-test-cradle
 ---
 
@@ -37,6 +38,7 @@ Mike Walach’s illustrated instructions cover the parts list, foamboard wing, c
 - **PETG:** fuselage lid, motor mounting, wing support and clips, a control horn, and tail clips (foam tail, 3 mm plywood, and 30° and 45° V-tails).
 - **DXF:** two patterns for the horizontal and vertical tailfeathers.
 - **Fusion:** editable designs for every printed part.
+- **STEP:** every printed part for SolidWorks, Onshape, FreeCAD, and other CAD programs.
 
 - **Bench test cradle:** holds the airplane on a table for motor and flight-controller tests with the propeller on.
 
