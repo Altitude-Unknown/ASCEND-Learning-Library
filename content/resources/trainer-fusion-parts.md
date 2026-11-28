@@ -1,7 +1,7 @@
 ---
 id: trainer-fusion-parts
 title: Trainer Airplane — Fusion Part Designs
-description: Sixteen editable Fusion designs for the trainer airplane's printed
+description: Seventeen editable Fusion designs for the trainer airplane's printed
   parts, including the fuselage and lid, nose, mounts, wing clips, and tail clips.
 topic: fabrication
 kind: CAD model
@@ -18,6 +18,7 @@ assetIds:
 - rc-airplanes-trainer-airplane-fusion-parts-servo
 - rc-airplanes-trainer-airplane-fusion-parts-motor-mount
 - rc-airplanes-trainer-airplane-fusion-parts-motor-mount-nut
+- rc-airplanes-trainer-airplane-fusion-parts-motor-mount-nut-wrench
 - rc-airplanes-trainer-airplane-fusion-parts-control-horn
 - rc-airplanes-trainer-airplane-fusion-parts-test-mount
 - rc-airplanes-trainer-airplane-fusion-parts-wind-support
@@ -28,7 +29,7 @@ assetIds:
 - rc-airplanes-trainer-airplane-fusion-parts-empanage-clip-v-tail-30
 - rc-airplanes-trainer-airplane-fusion-parts-empannage-clip-v-tail-45
 - rc-airplanes-trainer-airplane-fusion-parts-empannage-clip-v-tail-45-foam
-updated: '2026-11-14'
+updated: '2026-11-28'
 format: F3D
 related:
 - trainer-build-instructions
@@ -51,7 +52,7 @@ platforms:
 These are the editable Autodesk Fusion designs behind the trainer's printed parts. Open them in Fusion to change a part, then export a new STL for printing. If you only want to print the parts as designed, use the ready-made [64D TPU](/resources/trainer-tpu-parts/) and [PETG](/resources/trainer-petg-parts/) STL files instead. If your team uses a CAD program other than Fusion, download the [STEP part files](/resources/trainer-step-parts/).
 
 - **Fuselage, lid, and nose:** the fuselage (`Fuselag.f3z` archive), the fuselage lid, and the nose (`Nose.f3z` archive).
-- **Motor and servos:** the motor mount and nut, the servo mount, and the control horn.
+- **Motor and servos:** the motor mount and nut, a wrench for tightening the nut (`motor-mount-nut-wrench.f3d`), the servo mount, and the control horn.
 - **Bench test cradle:** `Test-Mount.f3d`, which holds the airplane for motor tests. See the [bench test cradle](/resources/trainer-bench-test-cradle/) page.
 - **Wing:** the wing support and the front and rear wing-band clips.
 - **Tail:** empennage clips for the foam tail, the 3 mm plywood tail, and V-tails at 30° and 45° (including a 45° foam version).

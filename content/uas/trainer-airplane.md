@@ -35,7 +35,7 @@ Mike Walach’s illustrated instructions cover the parts list, foamboard wing, c
 ## Find the right files
 
 - **64D TPU:** fuselage, nose, and servo mount.
-- **PETG:** fuselage lid, motor mounting, wing support and clips, a control horn, and tail clips (foam tail, 3 mm plywood, and 30° and 45° V-tails).
+- **PETG:** fuselage lid, motor mounting (including a wrench for the motor-mount nut), wing support and clips, a control horn, and tail clips (foam tail, 3 mm plywood, and 30° and 45° V-tails).
 - **DXF:** two patterns for the horizontal and vertical tailfeathers.
 - **Fusion:** editable designs for every printed part.
 - **STEP:** every printed part for SolidWorks, Onshape, FreeCAD, and other CAD programs.
