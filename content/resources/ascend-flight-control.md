@@ -11,16 +11,16 @@ audience:
 status: Available
 delivery: external
 origin: external
-updated: '2026-11-25'
+updated: '2026-11-29'
 subjects:
 - UAS
 platforms:
 - Fixed-Wing UAS
 actionLabel: Download from GitHub
 format: ZIP
-version: '2026.11.24.2'
+version: '2026.11.29.1'
 permalink: /resources/ascend-flight-control/
-externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/tag/flight-control-v2026.11.24.2
+externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/tag/flight-control-v2026.11.29.1
 related:
 - transmitter-configurator
 - flight-controller-v4-setup
@@ -75,9 +75,9 @@ The app has six tabs: **Mission**, **Flight**, **Aircraft Settings**, **Calibrat
 
 ASCEND Flight Control is released separately from the RC Configurator, so download it from its own release page:
 
-- [Mac (Apple silicon: M1 or newer)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.11.24.2/ASCEND-Flight-Control-macOS-ARM64.zip)
-- [Windows 10 or 11 (64-bit)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.11.24.2/ASCEND-Flight-Control-Windows-x64.zip)
-- [Raspberry Pi 4 or 5 (64-bit Raspberry Pi OS)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.11.24.2/ASCEND-Flight-Control-Raspberry-Pi-ARM64.zip)
+- [Mac (Apple silicon: M1 or newer)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.11.29.1/ASCEND-Flight-Control-macOS-ARM64.zip)
+- [Windows 10 or 11 (64-bit)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.11.29.1/ASCEND-Flight-Control-Windows-x64.zip)
+- [Raspberry Pi 4 or 5 (64-bit Raspberry Pi OS)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.11.29.1/ASCEND-Flight-Control-Raspberry-Pi-ARM64.zip)
 
 | Computer | How to install |
 | --- | --- |
@@ -119,7 +119,7 @@ A **mission** is the list of waypoints and actions the airplane flies in **AUTO*
 1. **Find your field.** Drag the map to move it. Zoom with the scroll wheel or two-finger scroll, the **+** and **−** buttons, or the + and − keys; the arrow keys pan. Trackpad pinch works on Mac and on Windows precision touchpads.
 2. **Click the map** to add a waypoint. Each click adds the next one at the end of the route.
 3. **Click a waypoint** on the map, or its row in the table, to select it. Its settings appear in the **Waypoint Editor** on the right.
-4. **Set its altitude, speed, and action**, then click **Apply Waypoint Changes**. Changes in the editor are not kept until you click it.
+4. **Set its altitude, speed, and action**, then click **Apply Waypoint Changes**. Changes in the editor are not kept until you click it. If the button is below the bottom of the window (a loiter adds more settings), scroll the editor down.
 5. **Drag a waypoint** to move it: click, hold, and drag.
 6. **Reorder or remove** waypoints with **Move Up**, **Move Down**, and **Delete** below the map.
 7. **Name the mission** in **Mission Name**, then click **Save** or **Save As**. Missions are saved as `.json` files that you can **Open** later or share with your team.
@@ -376,6 +376,7 @@ When the configurator updates the flight controller's firmware, ASCEND Flight Co
 
 ## Recent releases
 
+- **Scrolling Waypoint Editor** (2026.11.29.1). The editor scrolls, so **Apply Waypoint Changes** can be reached with a loiter selected on a laptop screen. Scrolling over a box no longer changes its value.
 - **Satellite imagery map** (2026.11.24.2). **Layers ▾ → Satellite imagery (US only)** shows aerial photos under your mission.
 - **pid.codes USB IDs** (2026.11.24.1). The RC Configurator tab recognizes transmitters and receivers with their new USB IDs.
 - **Survey grids and dragging waypoints** (2026.11.23.2). Drag waypoints to move them; lay out survey grids that take photos by distance; new Camera group in Aircraft Settings.
