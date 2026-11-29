@@ -43,6 +43,8 @@ The textbook's Landing Gear and both 2 mm plywood clip cards now link to the 64D
 
 Added a new trainer part, a wrench for tightening the motor-mount nut, in three forms: `motor-mount-nut-wrench.f3d` (Fusion_Parts), `.step` (STEP_Parts) and `.stl` (PETG_Parts, printed in PETG like the nut). All three are listed on the Fusion, STEP and PETG part pages. The STEP file is a single millimeter solid with blank author fields. The Fusion file's entries (including its Zstandard-compressed ones) contain no names, emails or local paths. The library now has 128 material records.
 
+Later on November 28, the contributor revised the wrench and replaced all three files in place (same filenames and URLs). The new STL is about 135 mm long, up from 125 mm. The checks above were repeated on the new files.
+
 ## Trainer STEP part files — November 28
 
 Added 16 STEP exports of the trainer's printed parts under `ASCEND-Materials/RC-Airplanes/Trainer-Airplane/STEP_Parts/`, so teams using CAD programs other than Fusion can edit them. The contributor exported them from the current Fusion designs on November 28. They are AP214 solids in millimeters, with blank author and organization fields. All are under the Pages limit (2.3 MiB total) and hosted directly. `scripts/import-materials.py` now accepts `.step` files. Resource: `/resources/trainer-step-parts/`, listed under CAD & Fabrication > CAD Files and linked from the trainer project page and the Fusion, PETG and TPU part pages. The library now has 125 material records.
