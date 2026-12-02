@@ -39,6 +39,10 @@ The contributor exported every trainer part from the current Fusion designs (`AS
 
 The textbook's Landing Gear and both 2 mm plywood clip cards now link to the 64D TPU parts. The library now has 116 material records.
 
+## Transmitter case STEP files and new control sticks — December 1
+
+The contributor supplied new left and right control sticks and STEP exports of the transmitter case. `Left Stick1.stl` and `Right Stick.stl` in `Tx-3D-Print/` were replaced in place (same filenames and URLs). The new sticks are 28.5 mm and 27.5 mm tall, up from 18.5 mm and 17.5 mm (the downloads were named `Left Stick.stl`; the original `Left Stick1.stl` name was kept). Three STEP files went into `Tx-3D-Print/STEP_Parts/`: `Trasmitter Case.step` (the case assembly with top, bottom, handle, buttons and both sticks, 9.4 MiB), `Left Stick1.step` and `Right Stick.step`. They are AP214 files in millimeters with blank author and organization fields, all under the Pages limit and hosted directly. They are listed on `/resources/transmitter-case/`. The `v4 Trasmitter Case.f3z` Fusion design still has the earlier sticks. The library now has 131 material records.
+
 ## Trainer motor-mount nut wrench — November 28
 
 Added a new trainer part, a wrench for tightening the motor-mount nut, in three forms: `motor-mount-nut-wrench.f3d` (Fusion_Parts), `.step` (STEP_Parts) and `.stl` (PETG_Parts, printed in PETG like the nut). All three are listed on the Fusion, STEP and PETG part pages. The STEP file is a single millimeter solid with blank author fields. The Fusion file's entries (including its Zstandard-compressed ones) contain no names, emails or local paths. The library now has 128 material records.

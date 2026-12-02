@@ -105,6 +105,8 @@ test('Imported books, slides, and project parts link to actual files',async({pag
  const stepFile=await request.get(await step.first().getAttribute('href'),{headers:{Range:'bytes=0-12'}});
  expect(stepFile.ok()).toBeTruthy();
  expect((await stepFile.body()).subarray(0,13).toString()).toBe('ISO-10303-21;');
+ await page.goto('/resources/transmitter-case/');
+ await expect(page.getByRole('link',{name:/^Download STEP/})).toHaveCount(3);
  await page.goto('/uas/trainer-airplane/');
  await page.getByRole('link',{name:'ASCEND Trainer Airplane Build Instructions',exact:true}).click();
  await expect(page.locator('#files')).toHaveCount(0);

@@ -2,7 +2,8 @@
 id: transmitter-case
 title: RC Transmitter — 3D-Printed Case
 description: Print-ready STL files for the RC transmitter's case, control sticks,
-  handle, and buttons, plus the Fusion design. Fits transmitter boards V3 and V4.
+  handle, and buttons, plus the Fusion design and STEP files for other CAD programs.
+  Fits transmitter boards V3 and V4.
 topic: fabrication
 kind: CAD model
 status: Available
@@ -22,8 +23,11 @@ assetIds:
 - tx-3d-print-rl-trim-button
 - tx-3d-print-rr-trim-button
 - tx-3d-print-v4-trasmitter-case
-updated: '2026-11-08'
-format: STL, F3Z
+- tx-3d-print-step-parts-trasmitter-case
+- tx-3d-print-step-parts-left-stick1
+- tx-3d-print-step-parts-right-stick
+updated: '2026-12-01'
+format: STL, F3Z, STEP
 related:
 - transmitter-v4-pcb
 - transmitter-configurator
@@ -41,6 +45,7 @@ keywords:
 - enclosure
 - 3D printing
 - STL
+- STEP
 ---
 
 ## About these files
@@ -54,8 +59,8 @@ The printed case for the Altitude Unknown RC transmitter. It fits both the V3 an
 | `Controller Top.stl` | Top half of the case | 1 |
 | `Controller Bottom.stl` | Bottom half of the case | 1 |
 | `Handle.stl` | Handle | 1 |
-| `Left Stick1.stl` | Left control stick | 1 |
-| `Right Stick.stl` | Right control stick | 1 |
+| `Left Stick1.stl` | Left control stick (28.5 mm tall) | 1 |
+| `Right Stick.stl` | Right control stick (27.5 mm tall) | 1 |
 | `Back Buttons.stl` | Caps for the right-angle buttons along the top | 5 |
 | `BIND Button.stl` | Bind button | 1 |
 | `RL-TRIM Button.stl` | Rudder trim, left | 1 |
@@ -70,5 +75,16 @@ The printed case for the Altitude Unknown RC transmitter. It fits both the V3 an
 ## Fusion design
 
 `v4 Trasmitter Case.f3z` is the complete case assembly in Autodesk Fusion. It includes models of the circuit board, battery, LCD, and joysticks, so you can check the fit before you change a part. It is a large file (136 MiB).
+
+The control sticks were updated on December 1, 2026. The new sticks are 10 mm taller than the earlier ones. The Fusion design above still has the earlier sticks, so use the STL or STEP files for the current ones.
+
+## STEP files
+
+For SolidWorks, Onshape, FreeCAD, Inventor, and other CAD programs that can't open Fusion files:
+
+- `Trasmitter Case.step` is the case assembly: top, bottom, handle, buttons, and both sticks (9.4 MiB).
+- `Left Stick1.step` and `Right Stick.step` are the current control sticks, one solid each.
+
+The files are in millimeters. A STEP file keeps the shape but not the Fusion design history, so there are no sketches or features to edit. Most CAD programs let you change the imported solid directly. When you're done, export a new STL to print it.
 
 These downloads preserve the original file contents and filenames. See the [Electronic Designs](/electronics/) section for the transmitter's circuit board and other ASCEND boards.
