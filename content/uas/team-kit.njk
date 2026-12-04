@@ -8,7 +8,7 @@ permalink: /uas/team-kit/
 <li class="kit-item">
 {%- if item.photo %}<img src="/assets/uas/team-kit/{{ item.photo }}" alt="{{ item.alt }}" width="800" height="600" loading="lazy">
 {%- else %}<div class="kit-photo-pending" aria-hidden="true"><span>Photo coming soon</span></div>{% endif %}
-<div class="kit-item-text"><h3>{{ item.name }}</h3>{% if item.detail %}<p>{{ item.detail }}</p>{% endif %}</div>
+<div class="kit-item-text"><h3>{{ item.name }}</h3>{% if item.detail %}<p>{{ item.detail }}</p>{% endif %}{% if item.use or item.link %}<p class="kit-use">{{ item.use }}{% if item.link %} <a href="{{ item.link.href }}">{{ item.link.label }}</a>{% endif %}</p>{% endif %}</div>
 <span class="kit-qty"><span class="visually-hidden">Quantity: </span>× {{ item.qty }}</span>
 </li>
 {%- endmacro -%}
