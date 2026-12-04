@@ -69,7 +69,7 @@
         { "name": "M5 × 30 hex bolts", "use": "Wing rubber band supports.", "qty": 8, "photo": "m5x30-bolts.jpg", "alt": "Stainless M5 × 30 socket-head bolts below a label reading M5 X 30." },
         { "name": "M5 × 20 hex bolts", "use": "Bolt the nose to the fuselage.", "qty": 8, "photo": "m5x20-bolts.jpg", "alt": "Stainless M5 × 20 socket-head bolts below a label reading M5 X 20." },
         { "name": "M5 heat-set inserts", "use": "Optional, for bolting the nose to the fuselage.", "qty": 8 },
-        { "name": "M3 × 20 hex bolts", "use": "Rear wing support, servo bracket and empennage clip.", "qty": 20, "photo": "m3x20-bolts.jpg", "alt": "Stainless M3 × 20 socket-head bolts below a label reading M3 X 20." },
+        { "name": "M3 × 22 hex bolts", "use": "Rear wing support, servo bracket and empennage clip.", "qty": 20 },
         { "name": "M3 × 55 hex bolts", "use": "Bolt the carbon fiber rod to the fuselage.", "qty": 4, "photo": "m3x55-bolts.jpg", "alt": "Long stainless M3 × 55 socket-head bolts below a label reading M3 X 55." },
         { "name": "M3 × 14 hex bolts", "use": "Motor mount.", "qty": 8 },
         { "name": "M3 nuts", "use": "Rear wing support, servo bracket, empennage clip, carbon fiber rod and motor mount.", "qty": 20, "photo": "m3-nuts.jpg", "alt": "Zinc-plated M3 hex nuts below a label reading M3 NUTS." },
