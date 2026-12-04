@@ -65,6 +65,7 @@
     {
       "id": "hardware",
       "title": "Bolts, nuts and cable ties",
+      "download": { "href": "/downloads/uas/ascend-hardware-size-check.pdf", "label": "Hardware size check (PDF, US Letter)", "note": "Print it at 100% (“Actual size”) and lay each bolt, screw or nut on its actual-size drawing to tell them apart." },
       "items": [
         { "name": "M5 × 30 hex bolts", "use": "Wing rubber band supports.", "qty": 8, "photo": "m5x30-bolts.jpg", "alt": "Stainless M5 × 30 socket-head bolts below a label reading M5 X 30." },
         { "name": "M5 × 20 hex bolts", "use": "Bolt the nose to the fuselage.", "qty": 8, "photo": "m5x20-bolts.jpg", "alt": "Stainless M5 × 20 socket-head bolts below a label reading M5 X 20." },
