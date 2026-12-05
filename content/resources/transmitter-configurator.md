@@ -11,7 +11,7 @@ audience:
 status: Available
 delivery: external
 origin: external
-updated: '2026-11-19'
+updated: '2026-12-04'
 subjects:
 - UAS
 platforms:
@@ -288,6 +288,19 @@ If automatic update mode fails, the **Connection guide** box gives the manual me
 
 The flight controller update checks which board is connected and only writes firmware built for it. It keeps your parameters and calibrations. Use only the configurator to update the ASCEND flight controller, not the firmware pages in QGroundControl or Mission Planner.
 
+### Set up a newly built flight controller
+
+A new ASCEND flight controller has a blank chip, so it doesn't appear as a serial port. The configurator can set it up from scratch:
+
+1. Connect the flight controller's USB. Hold **BOOT**, press and release **RESET**, then release **BOOT**.
+2. Choose **Flight controller (ArduPlane)**, click **Check GitHub**, then **Refresh Ports**.
+3. In **Flight controller USB port**, choose **Blank flight controller (STM32 USB DFU)** and click **Download and Flash Latest**.
+4. When the status line asks, press **RESET** once without holding BOOT. The configurator then writes ArduPlane.
+
+The configurator writes the flight controller's bootloader, checks it, and then writes ArduPlane the same way as a normal update. It writes nothing if the chip already has firmware or if more than one blank board is connected. Then calibrate the board as described in the [Flight Controller V4 Setup Guide](/resources/flight-controller-v4-setup/).
+
+On Windows, the blank board appears as **STM32 BOOTLOADER** and needs the WinUSB driver the first time: run [Zadig](https://zadig.akeo.ie/), choose **STM32 BOOTLOADER**, select **WinUSB**, and click **Install Driver**.
+
 ### Flash a file from this computer
 
 Choose **Local file on this computer** under **Firmware source** to flash a firmware file you already have, such as an older release or a build from your instructor. Select one processor (the both-processors option is not available in this mode), click **Choose File…**, and pick the file:
@@ -336,6 +349,7 @@ If the status says the command is not supported, update the transmitter firmware
 
 ## Recent releases
 
+- **Set up a blank flight controller** (2026.12.4.1). The configurator can install the bootloader on a newly built ASCEND flight controller and then write ArduPlane, with no other tools.
 - **Flash a local file** (2026.11.15). The Firmware Update tab can flash a firmware file from your computer.
 - **Bind trim-save and the flight-tested setup** (2026.11.14). Hold the transmitter's Bind button for 1 second to save your trims to the ASCEND flight controller. Update the transmitter, receiver and flight controller together, then rebind. See the [Flight Controller V4 Setup Guide](/resources/flight-controller-v4-setup/).
 - **Sensor orientation built in** (2026.11.09). Boards set up with 2026.11.01 used `AHRS_ORIENTATION=14`: after updating, set it to 0 and redo the accelerometer and compass calibrations before flight.
