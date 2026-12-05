@@ -288,7 +288,7 @@ If automatic update mode fails, the **Connection guide** box gives the manual me
 
 The flight controller update checks which board is connected and only writes firmware built for it. It keeps your parameters and calibrations. Use only the configurator to update the ASCEND flight controller, not the firmware pages in QGroundControl or Mission Planner.
 
-### Set up a newly built flight controller
+<h3 id="set-up-a-newly-built-flight-controller">Set up a newly built flight controller</h3>
 
 A new ASCEND flight controller has a blank chip, so it doesn't appear as a serial port. The configurator can set it up from scratch:
 
