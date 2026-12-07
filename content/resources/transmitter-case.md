@@ -29,6 +29,7 @@ assetIds:
 updated: '2026-12-01'
 format: STL, F3Z, STEP
 related:
+- transmitter-quick-reference
 - transmitter-v4-pcb
 - transmitter-configurator
 delivery: download

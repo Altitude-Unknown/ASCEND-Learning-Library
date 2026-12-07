@@ -1210,6 +1210,17 @@
     "publicUrl": "https://pub-c44fad737a904733b8cd98e5e7e81ea9.r2.dev/r2-upload/tx-3d-print-v4-trasmitter-case.f3z"
   },
   {
+    "id": "tx-reference-rc-transmitter-quick-reference-card",
+    "source": "Tx-Reference/RC Transmitter Quick Reference Card.pdf",
+    "filename": "RC Transmitter Quick Reference Card.pdf",
+    "format": "PDF",
+    "bytes": 1402967,
+    "sha256": "969dcc1c990aa9cedba4eb52678e0d3434fececcaa8622a220b1bfc9c22e96ec",
+    "localPath": "downloads/imported/tx-reference-rc-transmitter-quick-reference-card.pdf",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
     "id": "yellowstone-walach-aerospace-cubesat-brd",
     "source": "YELLOWSTONE/Walach_Aerospace_CubeSat.brd",
     "filename": "Walach_Aerospace_CubeSat.brd",

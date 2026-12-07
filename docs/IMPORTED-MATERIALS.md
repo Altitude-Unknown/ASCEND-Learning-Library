@@ -39,6 +39,10 @@ The contributor exported every trainer part from the current Fusion designs (`AS
 
 The textbook's Landing Gear and both 2 mm plywood clip cards now link to the 64D TPU parts. The library now has 116 material records.
 
+## RC transmitter quick reference card — December 7
+
+The contributor supplied `RC Transmitter Quick Reference Card.pdf` (2 pages, 1.3 MiB), placed in `Tx-Reference/`. The front labels the transmitter's sticks, buttons and ports 1–15 from photos; the back lists the power-up modes and LED signals. The elevator trim positions were checked on an airplane before publishing, and the modes match the V3 transmitter firmware in release 2026.12.7.1. The PDF's only metadata is its title. It is hosted directly and listed on `/resources/transmitter-quick-reference/`, which repeats the card in text. The library now has 132 material records.
+
 ## Transmitter case STEP files and new control sticks — December 1
 
 The contributor supplied new left and right control sticks and STEP exports of the transmitter case. `Left Stick1.stl` and `Right Stick.stl` in `Tx-3D-Print/` were replaced in place (same filenames and URLs). The new sticks are 28.5 mm and 27.5 mm tall, up from 18.5 mm and 17.5 mm (the downloads were named `Left Stick.stl`; the original `Left Stick1.stl` name was kept). Three STEP files went into `Tx-3D-Print/STEP_Parts/`: `Trasmitter Case.step` (the case assembly with top, bottom, handle, buttons and both sticks, 9.4 MiB), `Left Stick1.step` and `Right Stick.step`. They are AP214 files in millimeters with blank author and organization fields, all under the Pages limit and hosted directly. They are listed on `/resources/transmitter-case/`. The `v4 Trasmitter Case.f3z` Fusion design still has the earlier sticks. The library now has 131 material records.
