@@ -21,6 +21,7 @@ activities:
 - Building & Integration
 courseUnit: 1
 related:
+- transmitter-quick-reference
 - remote-aircraft-textbook
 keywords:
 - transmitter

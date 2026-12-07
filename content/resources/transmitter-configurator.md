@@ -22,6 +22,7 @@ version: '2026.11.15'
 permalink: /resources/transmitter-configurator/
 externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/latest
 related:
+- transmitter-quick-reference
 - flight-controller-v4-setup
 - flight-lab-rc
 - flight-lab-rc-setup-video
