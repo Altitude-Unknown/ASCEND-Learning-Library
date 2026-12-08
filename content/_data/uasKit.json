@@ -5,7 +5,7 @@
       "id": "radio-and-flight-control",
       "title": "Radio and flight control",
       "items": [
-        { "name": "Altitude Unknown Transmitter", "detail": "Custom ASCEND transmitter PCB", "use": "How you control your airplane.", "qty": 1 },
+        { "name": "Altitude Unknown Transmitter", "detail": "Custom ASCEND transmitter PCB", "use": "How you control your airplane.", "qty": 1, "photo": "transmitter.jpg", "alt": "The black 3D-printed ASCEND transmitter with red gimbal sticks, a small OLED display between them and an antenna at the top." },
         { "name": "Flight controller and receiver combo", "detail": "Custom ASCEND flight controller PCB with built-in receiver", "use": "Flies autonomous missions. It has a built-in receiver.", "qty": 1 },
         { "name": "Altitude Unknown V5 receiver", "detail": "Custom ASCEND receiver PCB", "use": "Use it while you learn to fly, then swap in the flight controller.", "qty": 1 },
         { "name": "USB-C data cable", "use": "Programs and flashes the flight controller.", "qty": 1, "photo": "usb-c-cable.jpg", "alt": "A braided black USB-C cable, coiled in its orange retail bag." },
