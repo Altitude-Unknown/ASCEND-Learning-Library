@@ -18,7 +18,7 @@
       "items": [
         { "name": "Flite Test Radial 2218 brushless motor", "detail": "1180 kV", "use": "The flight motor for the ASCEND Trainer Airplane.", "qty": 1, "photo": "motor.jpg", "alt": "A Flite Test Radial 2218B 1180 kV motor in its cardboard box." },
         { "name": "Flite Test 40 A speed controller (ESC)", "detail": "With XT-60 connector", "use": "Drives the motor.", "qty": 1, "photo": "esc.jpg", "alt": "A Flite Test electronic speed controller in its foil retail bag." },
-        { "name": "Slow-fly propellers", "detail": "9 × 4.7, 25 CW and 25 CCW", "use": "Train with these. They don't break as easily. Mike flies only slow-fly props.", "qty": 50 },
+        { "name": "Slow-fly propellers", "detail": "9 × 4.7, 25 CW and 25 CCW", "use": "Train with these. They don't break as easily. Mike flies only slow-fly props.", "qty": 50, "photo": "slow-fly-props.jpg", "alt": "Bagged black Gemfan 9047 slow-fly propellers, with two loose propellers and their adapter rings above them." },
         { "name": "HQProp propellers", "detail": "10 × 4.5", "use": "Stiffer props for advanced pilots. More thrust, but they break easily.", "qty": 2, "photo": "prop-10x4-5.jpg", "alt": "A black two-blade HQProp propeller in a clear bag." }
       ]
     },
@@ -28,7 +28,7 @@
       "items": [
         { "name": "4S LiPo batteries", "detail": "Tattu R-Line 5.0, 1550 mAh", "use": "Flight batteries.", "qty": 2, "photo": "lipo-4s.jpg", "alt": "Two yellow Tattu R-Line version 5.0 1550 mAh LiPo battery boxes." },
         { "name": "Venom battery charger", "detail": "Pro Duo dual-power charger", "use": "Charges your flight batteries.", "link": { "href": "/uas-hardware/batteries-and-chargers/", "label": "Batteries and chargers lesson" }, "qty": 1, "photo": "venom-charger.jpg", "alt": "A Venom Pro Duo dual-power battery charger in its black box." },
-        { "name": "XT-60 battery charger cable", "use": "The Venom charger comes with one cable. This second one lets you charge two batteries at once.", "qty": 1 },
+        { "name": "XT-60 battery charger cable", "use": "The Venom charger comes with one cable. This second one lets you charge two batteries at once.", "qty": 1, "photo": "xt60-charge-cable.jpg", "alt": "A red and black charge lead with banana plugs on one end and a yellow XT-60 connector on the other." },
         { "name": "XT-90 charge cable for the Venom charger", "use": "Needed only if you buy larger batteries.", "qty": 1, "photo": "xt90-charge-cable.jpg", "alt": "A red and black charge lead with banana plugs on one end and a yellow XT-90 connector on the other." },
         { "name": "XT-60 battery extension", "detail": "6 in", "use": "Needed only if you lengthen your fuselage.", "qty": 1, "photo": "xt60-extension.jpg", "alt": "A short red and black lead with a yellow XT-60 connector on each end." },
         { "name": "Battery tester", "detail": "Digital cell and capacity checker", "use": "Checks your LiPos in the field. Keep it in your field kit.", "qty": 1, "photo": "battery-tester.jpg", "alt": "A black digital battery capacity checker with an LCD screen and three buttons." },
@@ -70,7 +70,7 @@
         { "name": "M5 × 30 hex bolts", "use": "Wing rubber band supports.", "qty": 8, "photo": "m5x30-bolts.jpg", "alt": "Stainless M5 × 30 socket-head bolts below a label reading M5 X 30." },
         { "name": "M5 × 20 hex bolts", "use": "Bolt the nose to the fuselage.", "qty": 8, "photo": "m5x20-bolts.jpg", "alt": "Stainless M5 × 20 socket-head bolts below a label reading M5 X 20." },
         { "name": "M5 heat-set inserts", "use": "Optional, for bolting the nose to the fuselage.", "qty": 8, "photo": "m5-inserts.jpg", "alt": "Brass knurled M5 heat-set inserts." },
-        { "name": "M3 × 22 hex bolts", "use": "Rear wing support, servo bracket and empennage clip.", "qty": 20 },
+        { "name": "M3 × 22 hex bolts", "use": "Rear wing support, servo bracket and empennage clip.", "qty": 20, "photo": "m3x22-bolts.jpg", "alt": "Stainless M3 × 22 socket-head bolts below a label reading M3X22." },
         { "name": "M3 × 55 hex bolts", "use": "Bolt the carbon fiber rod to the fuselage.", "qty": 4, "photo": "m3x55-bolts.jpg", "alt": "Long stainless M3 × 55 socket-head bolts below a label reading M3 X 55." },
         { "name": "M3 × 14 hex bolts", "use": "Motor mount.", "qty": 8, "photo": "m3x14-bolts.jpg", "alt": "Five stainless M3 × 14 socket-head bolts below a label reading M3X14." },
         { "name": "M3 nuts", "use": "Rear wing support, servo bracket, empennage clip, carbon fiber rod and motor mount.", "qty": 20, "photo": "m3-nuts.jpg", "alt": "Zinc-plated M3 hex nuts below a label reading M3 NUTS." },
