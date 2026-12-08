@@ -18,6 +18,42 @@
   ],
   "toc": [
     {
+      "title": "The ASCEND transmitter",
+      "id": "the-ascend-transmitter"
+    },
+    {
+      "title": "— How it works",
+      "id": "how-the-ascend-transmitter-works"
+    },
+    {
+      "title": "— Controls",
+      "id": "ascend-transmitter-controls"
+    },
+    {
+      "title": "— Power-up modes",
+      "id": "ascend-transmitter-power-up-modes"
+    },
+    {
+      "title": "— Setting up models",
+      "id": "setting-up-the-ascend-transmitter"
+    },
+    {
+      "title": "— Binding",
+      "id": "binding-the-ascend-transmitter"
+    },
+    {
+      "title": "— When the signal is lost",
+      "id": "ascend-transmitter-failsafe"
+    },
+    {
+      "title": "— Flight timer",
+      "id": "ascend-transmitter-timer"
+    },
+    {
+      "title": "— Buddy box training",
+      "id": "ascend-transmitter-buddy-box"
+    },
+    {
       "title": "Transmitters",
       "id": "transmitters"
     },
@@ -190,6 +226,78 @@
 }
 ---
 <p>Fixed wing and multirotor aircraft have a lot of the same hardware in common. Motors, transmitters, receivers, electronic speed controllers etc. are all common between the two. This chapter will cover the basic hardware and tools in most unmanned systems. More advanced and specialized hardware will be covered in later chapters.</p>
+<h2 id="the-ascend-transmitter">The ASCEND transmitter</h2>
+<p>ASCEND aircraft are flown with the ASCEND transmitter, a radio designed for the project by Altitude Unknown. Everything about it is open: the <a href="/resources/transmitter-v4-pcb/">circuit board</a>, the <a href="/resources/transmitter-case/">3D-printed case</a>, and the firmware. Most commercial transmitters are set up through menus on the radio. This one is set up from a computer with the <a href="/resources/transmitter-configurator/">Altitude Unknown RC Configurator</a>, which also updates its firmware.</p>
+<p>This section explains how the ASCEND transmitter works. The rest of the chapter uses a commercial radio, the Spektrum DX6e. Rates, expo, mixing, reversing, travel, sub trim and binding mean the same thing on both radios; only the way you set them changes.</p>
+<figure class="textbook-figure"><a href="/assets/uas-hardware/ascend-transmitter-quick-reference.jpg"><img src="/assets/uas-hardware/ascend-transmitter-quick-reference.jpg" alt="The front of the RC Transmitter Quick Reference card. A photo of the transmitter's face labels 1 the throttle/rudder left stick, 2 the aileron/elevator right stick, 3 the OLED display, 4 and 5 the rudder trim buttons, 6 the Bind button, 7 the power switch, 8 the blue Ch5/Trainer button, and 9 and 10 the M0 and ESP32 USB ports. A second photo, taken from the antenna end, labels the top-edge buttons: 11 aileron right trim, 12 aileron left trim, 13 Ch6, 14 elevator down trim and 15 elevator up trim." width="1081" height="1400" loading="lazy"></a><figcaption><p>The front of the <a href="/resources/transmitter-quick-reference/">RC Transmitter Quick Reference card</a>. The numbers 1–15 are used throughout this section. The back of the card lists the power-up modes.</p></figcaption></figure>
+<h3 id="how-the-ascend-transmitter-works">How it works</h3>
+<p>The transmitter has two processors. The main one, an <strong>ATSAMD21 (M0)</strong> microcontroller, reads the sticks and buttons many times a second. It turns each stick position into a pulse width between 1000 µs and 2000 µs, with 1500 µs at center, the same signal a servo uses. It applies the model's rates, expo, trims and reversing, then sends the four channels to the aircraft as a short radio packet.</p>
+<p>The packet goes out on an <strong>RFM95W LoRa radio at 915 MHz</strong>. LoRa is a long-range, low-power radio method that is built to be heard through noise. Each packet holds the rudder, aileron, elevator and throttle values, the state of the Ch5 and Ch6 buttons, the model's <strong>bind code</strong> and a sequence number. The ASCEND transmitter does not use DSMX, ACCST or any other commercial protocol, so it only works with ASCEND receivers, including the one built into the ASCEND flight controller.</p>
+<p>The second processor, an <strong>ESP32-C3</strong>, handles everything that is not the control link: the buddy box link to a second transmitter, and the Bluetooth gamepad used with flight simulators. Model settings are stored in <strong>FRAM</strong> memory on the board, which keeps them when the power is off. The transmitter holds up to 16 models.</p>
+<h3 id="ascend-transmitter-controls">Controls</h3>
+<div class="textbook-table activity-table" role="region" aria-label="ASCEND transmitter controls" tabindex="0"><table><caption>ASCEND transmitter controls (numbers from the quick reference card)</caption><thead><tr><th scope="col">Control</th><th scope="col">What it does</th></tr></thead><tbody>
+<tr><th scope="row">1 Left stick</th><td>Throttle (up and down) and rudder (left and right)</td></tr>
+<tr><th scope="row">2 Right stick</th><td>Elevator (up and down) and aileron (left and right)</td></tr>
+<tr><th scope="row">3 Display</th><td>Shows the setup menu in OLED setup mode</td></tr>
+<tr><th scope="row">4, 5 Rudder trims</th><td>Rudder trim left and right</td></tr>
+<tr><th scope="row">11, 12 Aileron trims</th><td>Aileron trim right and left</td></tr>
+<tr><th scope="row">14, 15 Elevator trims</th><td>Elevator trim down and up</td></tr>
+<tr><th scope="row">6 Bind</th><td>Bind mode at power-up; in flight, a 1-second hold saves trims to the ASCEND flight controller</td></tr>
+<tr><th scope="row">8 Ch5 / Trainer</th><td>Toggles channel 5. On the ASCEND flight controller it switches between FBWA and MANUAL. On an instructor's radio it can hand control to the student instead</td></tr>
+<tr><th scope="row">13 Ch6</th><td>Toggles channel 6. On the ASCEND flight controller it switches AUTO on and off</td></tr>
+<tr><th scope="row">7 Power</th><td>Slide switch</td></tr>
+<tr><th scope="row">9 M0 USB, 10 ESP32 USB</th><td>Connect to the RC Configurator for setup and firmware updates</td></tr>
+</tbody></table></div>
+<p>Each trim press moves that channel's center by 5 µs, up to 500 µs either way. The trim is saved in the active model, so it is still there the next time you switch on.</p>
+<h3 id="ascend-transmitter-power-up-modes">Power-up modes</h3>
+<p>The transmitter decides what to do at the moment it is switched on. Hold the buttons while you switch on the power (7), and keep holding until the LED shows the mode.</p>
+<div class="textbook-table activity-table" role="region" aria-label="ASCEND transmitter power-up modes" tabindex="0"><table><caption>Power-up modes</caption><thead><tr><th scope="col">Hold at power-up</th><th scope="col">Mode</th><th scope="col">LED / sound</th><th scope="col">What it's for</th></tr></thead><tbody>
+<tr><th scope="row">Nothing, throttle low</th><td>Normal</td><td>Solid</td><td>Flying</td></tr>
+<tr><th scope="row">Nothing, throttle high</th><td>Safety lock</td><td>Fast blink + two-note tone every 2 s</td><td>Sends nothing. Lower the throttle and restart</td></tr>
+<tr><th scope="row">6 Bind</th><td>Bind</td><td>Slow blink</td><td>Teaches the receiver this model's bind code</td></tr>
+<tr><th scope="row">6 Bind + 11 Aileron Right Trim</th><td>USB config</td><td>Slow blink</td><td>RC Configurator: models, firmware, Master/Student. Radio off</td></tr>
+<tr><th scope="row">11 Aileron Right Trim, throttle high</th><td>ESC calibration</td><td>3 quick flashes, then normal</td><td>Sends full throttle at once to calibrate the ESC. <strong>Propeller off</strong></td></tr>
+<tr><th scope="row">4 + 5 both Rudder Trims</th><td>OLED setup</td><td>Slow blink</td><td>Edit reverse, rate and expo on the display. Radio off</td></tr>
+<tr><th scope="row">8 Ch5</th><td>Simulator</td><td>Solid</td><td>USB and Bluetooth gamepad for flight simulators. Radio off</td></tr>
+</tbody></table></div>
+<p>The <strong>safety lock</strong> is the most important of these. If the transmitter is switched on with the throttle up, it sends nothing at all, so the motor cannot start by surprise. Two short LED flashes followed by a pause mean the radio chip did not start. That is a hardware fault, not a setting.</p>
+<h3 id="setting-up-the-ascend-transmitter">Setting up models</h3>
+<p>Connect the transmitter to a computer in USB config mode and open the <a href="/resources/transmitter-configurator/">RC Configurator</a>. For each model you can set:</p>
+<ul><li>
+the name, up to 15 characters, and the aircraft type: conventional tail, V-tail or elevons;
+</li><li>
+rates and expo for each channel;
+</li><li>
+reversing, endpoints (travel) and sub trim;
+</li><li>
+aileron-to-rudder mixing;
+</li><li>
+what the Ch5 and Ch6 buttons do;
+</li><li>
+the model's bind code.
+</li></ul>
+<p>These are the same settings the Spektrum walkthrough below sets through the radio's menus. For small changes at the field, OLED setup mode edits reverse, rate and expo for the rudder, aileron and elevator without a computer.</p>
+<h3 id="binding-the-ascend-transmitter">Binding</h3>
+<p>Every model has its own bind code, and a receiver only obeys packets that carry the code it has stored. Binding copies the code from the transmitter into the receiver:</p>
+<ol><li>
+Make the model you want to fly the active model.
+</li><li>
+Hold the receiver's Bind button while you power the receiver, and release it once the receiver blinks in bind mode.
+</li><li>
+Hold Bind (6) while you switch on the transmitter. Its LED blinks slowly.
+</li><li>
+Wait for the receiver to confirm, then release Bind.
+</li><li>
+Switch both off and on again, with the throttle low.
+</li></ol>
+<p>Updating a receiver's firmware clears its bind code, so bind again after every receiver update.</p>
+<h3 id="ascend-transmitter-failsafe">When the signal is lost</h3>
+<p>The receiver watches how long it has been since the last good packet. If the link drops for up to 1 second, it keeps the last commands. After about 1.2 seconds it cuts the motor and disarms. After 3 seconds it centers the rudder, aileron and elevator. To fly again, it needs fresh packets from the right transmitter and the throttle back at idle.</p>
+<h3 id="ascend-transmitter-timer">Flight timer</h3>
+<p>The transmitter counts the time the throttle is above idle. After 5 minutes of throttle time it plays an alarm, then a shorter reminder every minute after that. The count pauses at idle and starts over each time you switch on. Use it as a reminder to land before the battery runs low. It does not measure the battery itself.</p>
+<h3 id="ascend-transmitter-buddy-box">Buddy box training</h3>
+<p>Two ASCEND transmitters can be linked so an instructor and a student fly the same aircraft. One radio is set as the <strong>Master</strong> (instructor) and the other as the <strong>Student</strong> in the RC Configurator. Only the Master talks to the aircraft; the Student sends its stick positions to the Master over the ESP32 link. The instructor presses Ch5 / Trainer (8) to give the student control and presses it again to take it back. Moving a Master stick well away from where it was at the hand-off also takes control back, and so does losing the link to the Student. See the <a href="/resources/buddy-box-video/">buddy box overview video</a>.</p>
+<p>More: the <a href="/resources/transmitter-quick-reference/">quick reference card</a> to print and keep with the radio, the <a href="/resources/transmitter-configurator/">RC Configurator user guide</a>, and the <a href="/resources/uas-transmitter-lab/">Transmitter lab activity</a>.</p>
 <h2 id="transmitters">Transmitters</h2>
 <p>A transmitter is an RF (Radio Frequency) device used to control a remote aircraft. Transmitters can operate in many different frequencies such as 90 MHZ, 900MHZ, and 2.4 GHz, with 2.4 GHz being the most common today. Different brands of transmitters use different protocols (the “language the transmitter speaks”) to send and receive data from the aircraft. DSM2/DSMX (Spektrum), ACCST (FrSky), FASST/S-FHSS (Futaba), and AFHDS (FlySky) are the most commonly used protocols. When purchasing a transmitter and receiver, you want to make sure they use the same protocol (speak the same language). The transmitter may be the most expensive part of your remote aircraft system, however most transmitters can work with multiple aircraft. The transmitter shown here can hold 250 different aircraft at a time so your transmitter should last you a long time.</p>
 <p>These are some of the things that you will likely do for most aircraft that you wish to set up in your transmitter.</p>

@@ -13,6 +13,10 @@
       ],
       "readings": [
         {
+          "title": "The ASCEND transmitter",
+          "id": "the-ascend-transmitter"
+        },
+        {
           "title": "Transmitters",
           "id": "transmitters"
         },
