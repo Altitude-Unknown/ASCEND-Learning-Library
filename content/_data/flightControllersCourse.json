@@ -33,6 +33,10 @@
           "id": "ardupilot-and-mission-planner"
         },
         {
+          "title": "ASCEND Flight Control",
+          "id": "ascend-flight-control"
+        },
+        {
           "title": "QGroundControl",
           "id": "qgroundcontrol"
         }
