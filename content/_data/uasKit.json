@@ -6,7 +6,7 @@
       "title": "Radio and flight control",
       "items": [
         { "name": "Altitude Unknown Transmitter", "detail": "Custom ASCEND transmitter PCB", "use": "How you control your airplane.", "qty": 1, "photo": "transmitter.jpg", "alt": "The black 3D-printed ASCEND transmitter with red gimbal sticks, a small OLED display between them and an antenna at the top." },
-        { "name": "Flight controller and receiver combo", "detail": "Custom ASCEND flight controller PCB with built-in receiver", "use": "Flies autonomous missions. It has a built-in receiver.", "qty": 1 },
+        { "name": "Flight controller and receiver combo", "detail": "Custom ASCEND flight controller PCB with built-in receiver", "use": "Flies autonomous missions. It has a built-in receiver.", "qty": 1, "photo": "flight-controller.jpg", "alt": "The green ASCEND flight controller board with a black stub antenna, a u-blox GPS module, servo header pins and a USB-C port." },
         { "name": "Altitude Unknown V5 receiver", "detail": "Custom ASCEND receiver PCB", "use": "Use it while you learn to fly, then swap in the flight controller.", "qty": 1 },
         { "name": "USB-C data cable", "use": "Programs and flashes the flight controller.", "qty": 1, "photo": "usb-c-cable.jpg", "alt": "A braided black USB-C cable, coiled in its orange retail bag." },
         { "name": "Micro-USB data cable", "use": "Charges and programs the transmitter, and flashes the transmitter, receiver and data logger.", "qty": 1, "photo": "micro-usb-cable.jpg", "alt": "A coiled gray braided USB cable with a micro-USB connector." }
@@ -69,7 +69,7 @@
       "items": [
         { "name": "M5 × 30 hex bolts", "use": "Wing rubber band supports.", "qty": 8, "photo": "m5x30-bolts.jpg", "alt": "Stainless M5 × 30 socket-head bolts below a label reading M5 X 30." },
         { "name": "M5 × 20 hex bolts", "use": "Bolt the nose to the fuselage.", "qty": 8, "photo": "m5x20-bolts.jpg", "alt": "Stainless M5 × 20 socket-head bolts below a label reading M5 X 20." },
-        { "name": "M5 heat-set inserts", "use": "Optional, for bolting the nose to the fuselage.", "qty": 8 },
+        { "name": "M5 heat-set inserts", "use": "Optional, for bolting the nose to the fuselage.", "qty": 8, "photo": "m5-inserts.jpg", "alt": "Brass knurled M5 heat-set inserts." },
         { "name": "M3 × 22 hex bolts", "use": "Rear wing support, servo bracket and empennage clip.", "qty": 20 },
         { "name": "M3 × 55 hex bolts", "use": "Bolt the carbon fiber rod to the fuselage.", "qty": 4, "photo": "m3x55-bolts.jpg", "alt": "Long stainless M3 × 55 socket-head bolts below a label reading M3 X 55." },
         { "name": "M3 × 14 hex bolts", "use": "Motor mount.", "qty": 8, "photo": "m3x14-bolts.jpg", "alt": "Five stainless M3 × 14 socket-head bolts below a label reading M3X14." },
@@ -107,9 +107,9 @@
       { "name": "ASCEND Logger PCB", "use": "The main board for collecting air-quality data.", "qty": 1 },
       { "name": "3.7 V LiPo battery", "detail": "PKCELL LP785060, 2500 mAh", "use": "Powers the ASCEND Logger.", "qty": 1, "photo": "logger-lipo.jpg", "alt": "A flat silver PKCELL LP785060 3.7 V 2500 mAh LiPo pouch cell with red and black leads." },
       { "name": "PM2.5 air-quality sensor", "detail": "Adafruit PMSA003I", "use": "Connects to the ASCEND Logger for PM2.5 measurements.", "qty": 1, "photo": "pm25-sensor.jpg", "alt": "A blue Plantower PM2.5 sensor on an Adafruit PMSA003I breakout board, with a four-wire STEMMA QT cable." },
-      { "name": "PM2.5 sensor cable", "detail": "STEMMA QT", "use": "Connects the PM2.5 sensor to the ASCEND Logger.", "qty": 1 },
+      { "name": "PM2.5 sensor cable", "detail": "STEMMA QT", "use": "Connects the PM2.5 sensor to the ASCEND Logger.", "qty": 1, "photo": "pm25-cable.jpg", "alt": "A four-wire cable with red, black, blue and yellow leads and a small white connector on each end." },
       { "name": "32 GB microSD card", "use": "Stores the ASCEND Logger's data.", "qty": 1, "photo": "microsd-card.jpg", "alt": "A red and white Kootion 32 GB microSDHC card." },
-      { "name": "ASCEND mission patch", "qty": 1 }
+      { "name": "ASCEND mission patch", "qty": 1, "photo": "mission-patch.jpg", "alt": "A round embroidered ASCEND 2027–2029 patch showing a glider over blue mountains and a balloon payload against a yellow sun." }
     ]
   }
 }
