@@ -62,3 +62,11 @@ test('Mission Planner is offered alongside QGroundControl, with the Configurator
   await expect(page.locator('main a[href="https://ardupilot.org/planner/"]').first()).toBeVisible();
  }
 });
+
+test('ASCEND Board Test says which file to download from the RC Configurator release', async ({page}) => {
+ await page.goto('/software/');
+ const card = page.locator('.software-card', {has: page.getByRole('heading', {name: 'ASCEND Board Test', exact: true})});
+ await expect(card).toContainText('ASCEND-Board-Test');
+ await expect(card.getByRole('link', {name: /^Download latest/})).toHaveAttribute('href', 'https://github.com/Altitude-Unknown/RC-Airplane/releases/latest');
+ await expect(page.locator('section[aria-labelledby="software-builders"]')).toContainText('ASCEND Board Test');
+});

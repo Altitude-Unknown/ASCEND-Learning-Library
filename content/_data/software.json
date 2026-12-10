@@ -107,6 +107,16 @@
     },
     {
       "group": "builders",
+      "name": "ASCEND Board Test",
+      "status": "Beta",
+      "summary": "Check a newly built or repaired transmitter, receiver, or ASCEND flight controller on the bench. Plug the board in and the app recognizes it, runs every automatic check, and walks you through the rest (sticks, buttons, display, speaker, Bluetooth, servo outputs, GPS fix, and the arming button). It ends with a pass/fail list that says what to fix, and keeps a record of every board tested.",
+      "platforms": ["macOS (Apple Silicon)", "Windows x64", "Raspberry Pi (64-bit)"],
+      "download": "https://github.com/Altitude-Unknown/RC-Airplane/releases/latest",
+      "source": "https://github.com/Altitude-Unknown/RC-Airplane/tree/main/board_test",
+      "note": "It comes with the RC Configurator release: download the ASCEND-Board-Test file for your computer. Update the board with the RC Configurator before testing. YELLOWSTONE, the ASCEND Logger, and the other boards will be added later."
+    },
+    {
+      "group": "builders",
       "name": "SAMD21 Bootloader Flasher",
       "summary": "Install the Altitude Unknown USB bootloader on new SAMD21 boards (transmitter, receiver, YELLOWSTONE, and BOREALIS) with an Atmel-ICE programmer. Check Board shows which chip and bootloader a board has; Install Bootloader writes, verifies, and protects it. The bootloader lets the board take Arduino uploads over USB and shows a drive you can drop a UF2 file on.",
       "platforms": ["macOS (Apple Silicon)", "Windows x64", "Raspberry Pi (64-bit)"],
