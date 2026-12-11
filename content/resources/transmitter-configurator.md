@@ -11,14 +11,14 @@ audience:
 status: Available
 delivery: external
 origin: external
-updated: '2026-12-04'
+updated: '2026-12-11'
 subjects:
 - UAS
 platforms:
 - Fixed-Wing UAS
 actionLabel: View latest release on GitHub
 format: ZIP
-version: '2026.11.15'
+version: '2026.12.11.2'
 permalink: /resources/transmitter-configurator/
 externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/latest
 related:
@@ -109,6 +109,8 @@ After you connect, each slot in **Model Slots** shows its number, the model name
 - `(OK)` means the stored model passed its data check. `(BADCRC)` means it is damaged: load it, check every value, and save it again, or import it from a backup.
 - `(empty)` marks an unused slot.
 
+**A transmitter with no models** gets one automatically: when you connect it, the configurator adds a model named **Trainer** in slot 0 and makes it active. It has a random bind code, 40% expo on aileron, elevator and rudder, and a 30% aileron rate; everything else is at its default. Bind the receiver to it before flying.
+
 Use the buttons under the list to manage models:
 
 | Button | What it does |
@@ -192,11 +194,13 @@ Double-click a value to edit it. Double-clicking a channel name only renames its
 
 | Column | Range | What it does |
 | --- | --- | --- |
-| **Rate%** | 0 to 100 | How far the surface moves at full stick. Lower values make the airplane gentler |
-| **Expo%** | −100 to 100 | Positive values soften response near center stick while keeping full travel at the ends |
+| **Rate%** | 0 to 100 | How far the surface moves at full stick. Lower values make the airplane gentler. Rudder, aileron and elevator only |
+| **Expo%** | −100 to 100 | Positive values soften response near center stick while keeping full travel at the ends. Rudder, aileron and elevator only |
 | **Subtrim** | −500 to 500 µs | Shifts the center position. The transmitter's trim buttons change this value in 5 µs steps |
 | **Min us / Max us** | 1000 to 2000 µs | The output's end points. Keep Min below Max |
 | **Reverse** | Yes / No | Reverses the direction the surface moves |
+
+Throttle has no rate or expo (the table shows —): it always uses its full range, so full stick is always full power.
 
 <p class="notice"><strong>Keep end points between 1000 and 2000 µs</strong>The configurator allows a wider range, but the ASCEND receiver rejects every control packet that contains a value outside 1000–2000 µs. One out-of-range end point stops the whole airplane from responding.</p>
 
@@ -213,7 +217,7 @@ Export every model before a firmware update. A transmitter that stores models in
 2. Click **New**, name the model, and select it in the list. Click **Load From Radio**.
 3. Choose the **Aircraft Type**. Leave **Mix aileron into rudder** off for now.
 4. Set **D10 / Trainer** to **Trainer** for buddy-box training, or to a Channel 5 option if the button switches flight modes.
-5. Start with modest rates, for example 70%, and leave expo at 0. Check that every end point is between 1000 and 2000 µs.
+5. Start with gentle settings, such as the Trainer model's 30% aileron rate and 40% expo, and raise them as the pilot gains experience. Check that every end point is between 1000 and 2000 µs.
 6. Click **Save To Radio**, then **Set Active**.
 7. If you clicked **New Bind**, or this is a new receiver, rebind the receiver.
 8. Restart the transmitter normally with the throttle down. Move each stick and fix any backward surface with the **Reverse** column, saving and restarting after each change.
@@ -223,7 +227,7 @@ Export every model before a firmware update. A transmitter that stores models in
 
 For buddy-box training, one transmitter is the **Instructor (Master)** and the other is the **Student**. The student's controls travel to the instructor's transmitter, and the instructor's transmitter is the only one that talks to the airplane. The instructor presses the D10 button to hand control to the student and presses it again to take control back. Moving an instructor stick also takes control back, as does losing the link to the student radio.
 
-The role is stored in the transmitter's ESP32-C3, so this tab has its own connection to the **ESP** USB connector. You only need to set a role once; it stays set after power-off and firmware updates.
+The role is stored in the transmitter's ESP32-C3, so this tab has its own connection to the **ESP** USB connector. You only need to set a role once; it stays set after power-off. Updating the ESP32 firmware with the configurator keeps it too: a Student stays a Student, and a new board, or one with no role, becomes **Instructor (Master)**. A transmitter with no role stays in Config Mode and won't transmit.
 
 <figure class="textbook-figure"><a href="/assets/resources/rc-configurator/02-instructor-student.png"><img src="/assets/resources/rc-configurator/02-instructor-student.png" alt="The Instructor / Student tab, titled Transmitter Role. An ESP32-C3 connection box holds an ESP Port list with Refresh and Connect buttons. A Detected transmitter box lists ESP MAC address, Current role, M0 operating mode, Current authority, Student link (last read) and Link counters, all showing dashes. An Assign role box reads Connect to the ESP32-C3 to read its role before making changes, above grayed-out Set as Instructor (Master) and Set as Student buttons and a Read Status Again button." width="1915" height="1020" loading="lazy"></a><figcaption>The Instructor / Student tab before connecting. The role buttons stay grayed out until the configurator has read the transmitter's current role.</figcaption></figure>
 
@@ -350,6 +354,7 @@ If the status says the command is not supported, update the transmitter firmware
 
 ## Recent releases
 
+- **Ready-to-fly defaults** (2026.12.11.2). Flashing a transmitter's ESP32 sets its role to Instructor (Master) unless it was a Student, and a transmitter with no models gets a **Trainer** model when you connect. Throttle no longer has rate or expo settings: it always uses its full range.
 - **Set up a blank flight controller** (2026.12.4.1). The configurator can install the bootloader on a newly built ASCEND flight controller and then write ArduPlane, with no other tools.
 - **Flash a local file** (2026.11.15). The Firmware Update tab can flash a firmware file from your computer.
 - **Bind trim-save and the flight-tested setup** (2026.11.14). Hold the transmitter's Bind button for 1 second to save your trims to the ASCEND flight controller. Update the transmitter, receiver and flight controller together, then rebind. See the [Flight Controller V4 Setup Guide](/resources/flight-controller-v4-setup/).
