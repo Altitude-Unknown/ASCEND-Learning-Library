@@ -109,7 +109,7 @@
       "group": "builders",
       "name": "ASCEND Board Test",
       "status": "Beta",
-      "summary": "Check a newly built or repaired transmitter, receiver, or ASCEND flight controller on the bench. Plug the board in and the app recognizes it, runs every automatic check, and walks you through the rest (sticks, buttons, display, speaker, Bluetooth, servo outputs, GPS fix, and the arming button). It ends with a pass/fail list that says what to fix, and keeps a record of every board tested.",
+      "summary": "Check a newly built or repaired transmitter, receiver, or ASCEND flight controller on the bench. Plug the board in and the app recognizes it, runs every automatic check, and walks you through the rest (sticks, buttons, display, speaker, the transmitter's radio and Bluetooth, servo outputs, GPS fix, the arming button, and the flight controller's LEDs). It ends with a pass/fail list that says what to fix, and keeps a record of every board tested.",
       "platforms": ["macOS (Apple Silicon)", "Windows x64", "Raspberry Pi (64-bit)"],
       "download": "https://github.com/Altitude-Unknown/RC-Airplane/releases/latest",
       "source": "https://github.com/Altitude-Unknown/RC-Airplane/tree/main/board_test",
