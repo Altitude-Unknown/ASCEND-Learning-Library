@@ -18,7 +18,7 @@ platforms:
 - Fixed-Wing UAS
 actionLabel: Download from GitHub
 format: ZIP
-version: '2026.12.11.4'
+version: '2026.12.11.5'
 permalink: /resources/ascend-flight-control/
 externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/latest
 related:
@@ -376,6 +376,7 @@ When the configurator updates the flight controller's firmware, ASCEND Flight Co
 
 ## Recent releases
 
+- **CH5 and CH6 toggle by default** (2026.12.11.5). In the **RC Configurator** tab, the Trainer model and new models toggle channel 5 and channel 6 from the D10 and D7 buttons, with FBWA at CH5 low and full surface rates.
 - **Role set right after an update** (2026.12.11.4). In the **RC Configurator** tab, updating both transmitter processors sets the transmitter's role straight away.
 - **Released with the other apps** (2026.12.11.3). ASCEND Flight Control now comes in the same release as the RC Configurator and the ASCEND Board Test, with the same version number, so its RC Configurator tab always matches the standalone RC Configurator. Nothing else changed.
 - **Ready-to-fly transmitter defaults** (2026.12.11.1). The **RC Configurator** tab matches RC Configurator 2026.12.11.2: flashing a transmitter's ESP32 keeps a Student as Student and makes any other board Instructor (Master), a transmitter with no models gets a **Trainer** model, and throttle no longer has rate or expo settings. See the [RC Configurator guide](/resources/transmitter-configurator/).

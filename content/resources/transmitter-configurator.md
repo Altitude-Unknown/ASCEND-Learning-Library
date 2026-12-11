@@ -18,7 +18,7 @@ platforms:
 - Fixed-Wing UAS
 actionLabel: View latest release on GitHub
 format: ZIP
-version: '2026.12.11.4'
+version: '2026.12.11.5'
 permalink: /resources/transmitter-configurator/
 externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/latest
 related:
@@ -109,7 +109,7 @@ After you connect, each slot in **Model Slots** shows its number, the model name
 - `(OK)` means the stored model passed its data check. `(BADCRC)` means it is damaged: load it, check every value, and save it again, or import it from a backup.
 - `(empty)` marks an unused slot.
 
-**A transmitter with no models** gets one automatically: when you connect it, the configurator adds a model named **Trainer** in slot 0 and makes it active. It has a random bind code, 40% expo on aileron, elevator and rudder, and a 30% aileron rate; everything else is at its default. Bind the receiver to it before flying.
+**A transmitter with no models** gets one automatically: when you connect it, the configurator adds a model named **Trainer** in slot 0 and makes it active. It has a random bind code, 40% expo on aileron, elevator and rudder, and a 30% aileron rate. Its **D10** button toggles channel 5 and its **D7** button toggles channel 6, with **FBWA at CH5 low — full surface rates** (see [Button channels](#button-channels)); everything else is at its default. Models made with **New** get the same buttons. For buddy-box training, set the instructor's **D10 / Trainer** back to **Trainer**. Bind the receiver to it before flying.
 
 Use the buttons under the list to manage models:
 
@@ -354,6 +354,7 @@ If the status says the command is not supported, update the transmitter firmware
 
 ## Recent releases
 
+- **CH5 and CH6 toggle by default** (2026.12.11.5). The Trainer model and new models set **D10** to toggle channel 5 and **D7** to toggle channel 6, with FBWA at CH5 low and full surface rates. For buddy-box training, set the instructor's **D10 / Trainer** back to **Trainer**.
 - **Role set right after an update** (2026.12.11.4). Updating both transmitter processors now flashes the ESP32 first, so the transmitter's role is set straight away instead of asking you to switch the transmitter off and on.
 - **One release for every app** (2026.12.11.3). The RC Configurator, [ASCEND Flight Control](/resources/ascend-flight-control/) and the ASCEND Board Test now come in the same release with the same version number. The configurator itself is unchanged from 2026.12.11.2.
 - **Ready-to-fly defaults** (2026.12.11.2). Flashing a transmitter's ESP32 sets its role to Instructor (Master) unless it was a Student, and a transmitter with no models gets a **Trainer** model when you connect. Throttle no longer has rate or expo settings: it always uses its full range.
