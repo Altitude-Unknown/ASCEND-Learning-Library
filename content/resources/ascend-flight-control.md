@@ -11,16 +11,16 @@ audience:
 status: Available
 delivery: external
 origin: external
-updated: '2026-12-04'
+updated: '2026-12-11'
 subjects:
 - UAS
 platforms:
 - Fixed-Wing UAS
 actionLabel: Download from GitHub
 format: ZIP
-version: '2026.12.10.1'
+version: '2026.12.11.1'
 permalink: /resources/ascend-flight-control/
-externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/tag/flight-control-v2026.12.10.1
+externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/tag/flight-control-v2026.12.11.1
 related:
 - transmitter-configurator
 - flight-controller-v4-setup
@@ -75,9 +75,9 @@ The app has six tabs: **Mission**, **Flight**, **Aircraft Settings**, **Calibrat
 
 ASCEND Flight Control is released separately from the RC Configurator, so download it from its own release page:
 
-- [Mac (Apple silicon: M1 or newer)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.12.10.1/ASCEND-Flight-Control-macOS-ARM64.zip)
-- [Windows 10 or 11 (64-bit)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.12.10.1/ASCEND-Flight-Control-Windows-x64.zip)
-- [Raspberry Pi 4 or 5 (64-bit Raspberry Pi OS)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.12.10.1/ASCEND-Flight-Control-Raspberry-Pi-ARM64.zip)
+- [Mac (Apple silicon: M1 or newer)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.12.11.1/ASCEND-Flight-Control-macOS-ARM64.zip)
+- [Windows 10 or 11 (64-bit)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.12.11.1/ASCEND-Flight-Control-Windows-x64.zip)
+- [Raspberry Pi 4 or 5 (64-bit Raspberry Pi OS)](https://github.com/Altitude-Unknown/RC-Airplane/releases/download/flight-control-v2026.12.11.1/ASCEND-Flight-Control-Raspberry-Pi-ARM64.zip)
 
 | Computer | How to install |
 | --- | --- |
@@ -376,6 +376,7 @@ When the configurator updates the flight controller's firmware, ASCEND Flight Co
 
 ## Recent releases
 
+- **Ready-to-fly transmitter defaults** (2026.12.11.1). The **RC Configurator** tab matches RC Configurator 2026.12.11.2: flashing a transmitter's ESP32 keeps a Student as Student and makes any other board Instructor (Master), a transmitter with no models gets a **Trainer** model, and throttle no longer has rate or expo settings. See the [RC Configurator guide](/resources/transmitter-configurator/).
 - **New app icon** (2026.12.10.1). The app has its own green **FC** icon, so it is easy to tell apart from the other Altitude Unknown apps.
 - **Set up a blank flight controller** (2026.12.4.1). The **RC Configurator** tab can install the bootloader on a newly built ASCEND flight controller and then write ArduPlane. See [Set up a newly built flight controller](/resources/transmitter-configurator/#set-up-a-newly-built-flight-controller).
 - **Scrolling Waypoint Editor** (2026.11.29.1). The editor scrolls, so **Apply Waypoint Changes** can be reached with a loiter selected on a laptop screen. Scrolling over a box no longer changes its value.
