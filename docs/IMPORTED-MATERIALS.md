@@ -39,6 +39,10 @@ The contributor exported every trainer part from the current Fusion designs (`AS
 
 The textbook's Landing Gear and both 2 mm plywood clip cards now link to the 64D TPU parts. The library now has 116 material records.
 
+## Larger-slot control sticks — December 10
+
+The contributor supplied left and right control sticks with a larger slot for the joystick shaft, because some filament brands print the standard slot too tight. The downloads were named `left-stick` and `right-stick` (`.stl` and `.step`); they were renamed `Left Stick Larger Slot` and `Right Stick Larger Slot` so they can't be mistaken for the standard sticks, which are unchanged. The STLs are in `Tx-3D-Print/` and the STEPs in `Tx-3D-Print/STEP_Parts/`. Measured from the STLs: the outside matches the standard sticks (8 × 8 mm, 28.5 mm and 27.5 mm tall), and the slot is 2.10 × 1.50 mm instead of 2.10 × 1.45 mm and about 13.4 mm (left) and 11.4 mm (right) deep instead of about 3 to 4 mm. The STEP files are AP214 in millimeters with blank author and organization fields. They are listed on `/resources/transmitter-case/`. The library now has 136 material records.
+
 ## RC transmitter quick reference card — December 7
 
 The contributor supplied `RC Transmitter Quick Reference Card.pdf` (2 pages, 1.3 MiB), placed in `Tx-Reference/`. The front labels the transmitter's sticks, buttons and ports 1–15 from photos; the back lists the power-up modes and LED signals. The elevator trim positions were checked on an airplane before publishing, and the modes match the V3 transmitter firmware in release 2026.12.7.1. The PDF's only metadata is its title. It is hosted directly and listed on `/resources/transmitter-quick-reference/`, which repeats the card in text. The library now has 132 material records.

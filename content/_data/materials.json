@@ -1122,6 +1122,17 @@
     "publicUrl": ""
   },
   {
+    "id": "tx-3d-print-left-stick-larger-slot",
+    "source": "Tx-3D-Print/Left Stick Larger Slot.stl",
+    "filename": "Left Stick Larger Slot.stl",
+    "format": "STL",
+    "bytes": 296884,
+    "sha256": "840919fb14d8518d14f70093397398faff90657e5529ea1c8aea69ab5cdaecb3",
+    "localPath": "downloads/imported/tx-3d-print-left-stick-larger-slot.stl",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
     "id": "tx-3d-print-left-stick1",
     "source": "Tx-3D-Print/Left Stick1.stl",
     "filename": "Left Stick1.stl",
@@ -1155,6 +1166,17 @@
     "publicUrl": ""
   },
   {
+    "id": "tx-3d-print-right-stick-larger-slot",
+    "source": "Tx-3D-Print/Right Stick Larger Slot.stl",
+    "filename": "Right Stick Larger Slot.stl",
+    "format": "STL",
+    "bytes": 290284,
+    "sha256": "32ff6991c44013429e4fa0b891d5c2a0462ab57f0eed19d677a6b46807fe0a77",
+    "localPath": "downloads/imported/tx-3d-print-right-stick-larger-slot.stl",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
     "id": "tx-3d-print-right-stick",
     "source": "Tx-3D-Print/Right Stick.stl",
     "filename": "Right Stick.stl",
@@ -1166,6 +1188,17 @@
     "publicUrl": ""
   },
   {
+    "id": "tx-3d-print-step-parts-left-stick-larger-slot",
+    "source": "Tx-3D-Print/STEP_Parts/Left Stick Larger Slot.step",
+    "filename": "Left Stick Larger Slot.step",
+    "format": "STEP",
+    "bytes": 351647,
+    "sha256": "6c9e6d365eb0b0f2e6715cb4a83daa50f1aae78faa01fc1abae9e158395e2442",
+    "localPath": "downloads/imported/tx-3d-print-step-parts-left-stick-larger-slot.step",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
     "id": "tx-3d-print-step-parts-left-stick1",
     "source": "Tx-3D-Print/STEP_Parts/Left Stick1.step",
     "filename": "Left Stick1.step",
@@ -1173,6 +1206,17 @@
     "bytes": 376613,
     "sha256": "77ce0b0c63cb4a7955a1f51bd22cfc360b1a6c5c7421eba283390c70fca817b8",
     "localPath": "downloads/imported/tx-3d-print-step-parts-left-stick1.step",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
+    "id": "tx-3d-print-step-parts-right-stick-larger-slot",
+    "source": "Tx-3D-Print/STEP_Parts/Right Stick Larger Slot.step",
+    "filename": "Right Stick Larger Slot.step",
+    "format": "STEP",
+    "bytes": 347878,
+    "sha256": "4a947dae6220fa295f2648c10cebe9d0702d6fea9ff9b1bf43073efa2447491a",
+    "localPath": "downloads/imported/tx-3d-print-step-parts-right-stick-larger-slot.step",
     "hostedLocally": true,
     "publicUrl": ""
   },

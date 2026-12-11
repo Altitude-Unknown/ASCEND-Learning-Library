@@ -111,7 +111,7 @@ test('Imported books, slides, and project parts link to actual files',async({pag
  expect(sizePdf.ok()).toBeTruthy();
  expect((await sizePdf.body()).subarray(0,5).toString()).toBe('%PDF-');
  await page.goto('/resources/transmitter-case/');
- await expect(page.getByRole('link',{name:/^Download STEP/})).toHaveCount(3);
+ await expect(page.getByRole('link',{name:/^Download STEP/})).toHaveCount(5);
  await page.goto('/resources/transmitter-quick-reference/');
  const card=page.getByRole('link',{name:/^Download PDF/});
  await expect(card).toHaveCount(1);
