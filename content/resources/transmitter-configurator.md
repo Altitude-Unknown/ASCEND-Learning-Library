@@ -18,7 +18,7 @@ platforms:
 - Fixed-Wing UAS
 actionLabel: View latest release on GitHub
 format: ZIP
-version: '2026.12.11.2'
+version: '2026.12.11.3'
 permalink: /resources/transmitter-configurator/
 externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/latest
 related:
@@ -354,6 +354,7 @@ If the status says the command is not supported, update the transmitter firmware
 
 ## Recent releases
 
+- **One release for every app** (2026.12.11.3). The RC Configurator, [ASCEND Flight Control](/resources/ascend-flight-control/) and the ASCEND Board Test now come in the same release with the same version number. The configurator itself is unchanged from 2026.12.11.2.
 - **Ready-to-fly defaults** (2026.12.11.2). Flashing a transmitter's ESP32 sets its role to Instructor (Master) unless it was a Student, and a transmitter with no models gets a **Trainer** model when you connect. Throttle no longer has rate or expo settings: it always uses its full range.
 - **Set up a blank flight controller** (2026.12.4.1). The configurator can install the bootloader on a newly built ASCEND flight controller and then write ArduPlane, with no other tools.
 - **Flash a local file** (2026.11.15). The Firmware Update tab can flash a firmware file from your computer.
