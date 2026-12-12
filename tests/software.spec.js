@@ -28,6 +28,14 @@ test('Software page lists every app with current download links', async ({page})
    } else {
     await expect(download).toHaveCount(0);
    }
+   // Altitude Unknown apps show their color-coded app icon; third-party apps don't have one.
+   const icon = card.locator('img.software-icon');
+   if (app.icon) {
+    await expect(icon).toHaveAttribute('src', app.icon);
+    expect(await icon.evaluate(img => img.complete && img.naturalWidth > 0)).toBeTruthy();
+   } else {
+    await expect(icon).toHaveCount(0);
+   }
   }
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBeTruthy();
   const scan = await new AxeBuilder({page}).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();

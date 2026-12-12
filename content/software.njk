@@ -15,7 +15,7 @@ permalink: /software/
 {% for app in software.apps %}{% if app.group == group.id %}
 <article class="resource-card software-card">
 <div class="card-top"><span class="resource-kind"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>{{ app.kind or "Desktop app" }}</span>{% if app.status %}<span class="status">{{ app.status }}</span>{% endif %}</div>
-<h3>{{ app.name }}</h3>
+{% if app.icon %}<div class="software-title"><img class="software-icon" src="{{ app.icon }}" alt="" width="64" height="64"><h3>{{ app.name }}</h3></div>{% else %}<h3>{{ app.name }}</h3>{% endif %}
 <p>{{ app.summary }}</p>
 <ul class="software-platforms" aria-label="Platforms">{% for platform in app.platforms %}<li>{{ platform }}</li>{% endfor %}</ul>
 {% if app.note %}<p class="small">{{ app.note }}</p>{% endif %}
