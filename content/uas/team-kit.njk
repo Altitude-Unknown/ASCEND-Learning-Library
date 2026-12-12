@@ -14,7 +14,7 @@ permalink: /uas/team-kit/
 {%- endmacro -%}
 <div class="container">
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/uas/">UAS</a><span aria-hidden="true">/</span><span aria-current="page">{{ title }}</span></nav>
-<header class="section-hero"><span class="eyebrow">What you’ll receive</span><h1>{{ title }}</h1><p class="lead">{{ description }}</p><div class="project-links"><a class="button" href="/uas/trainer-airplane/">See the Trainer Airplane project →</a><a class="button outline" href="/build-fixed-wing/">Building a Fixed-Wing UAS course</a></div></header>
+<header class="section-hero"><span class="eyebrow">What you’ll receive</span><h1>{{ title }}</h1><p class="lead">{{ description }}</p><div class="project-links"><a class="button" href="/uas/trainer-airplane/">See the Trainer Airplane project →</a><a class="button outline" href="/build-fixed-wing/">Building a Fixed-Wing UAS course</a><a class="button outline" href="/downloads/uas/ascend-uas-quick-start-guide.pdf">Quick Start Guide (PDF, 8 pages)</a></div></header>
 <nav class="kit-contents" aria-label="Kit sections"><span class="eyebrow">Jump to a section</span><ul>{% for group in uasKit.groups %}<li><a href="#{{ group.id }}">{{ group.title }}</a></li>{% endfor %}<li><a href="#{{ uasKit.standard.id }}">{{ uasKit.standard.title }}</a></li></ul></nav>
 {% for group in uasKit.groups %}
 <section class="kit-group" aria-labelledby="{{ group.id }}"><h2 id="{{ group.id }}">{{ group.title }}</h2>{% if group.download %}<p>{{ group.download.note }} <a href="{{ group.download.href }}">{{ group.download.label }}</a></p>{% endif %}<ul class="kit-grid">{% for item in group.items %}{{ kitItem(item) }}{% endfor %}</ul></section>

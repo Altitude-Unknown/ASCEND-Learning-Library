@@ -221,6 +221,11 @@
         "description": "Everything a UAS team receives: electronics, power system, airframe parts, tools and supplies."
       },
       {
+        "title": "UAS Team Quick Start Guide",
+        "url": "/downloads/uas/ascend-uas-quick-start-guide.pdf",
+        "description": "The printed guide in every team’s binder: the project, your learning path, what’s in the box, first steps and safety, and where to find things online. PDF, 8 pages, US Letter."
+      },
+      {
         "title": "ASCEND Trainer Airplane",
         "url": "/uas/trainer-airplane/",
         "description": "Illustrated build instructions, printed parts, tail drawings, and Fusion assembly."
