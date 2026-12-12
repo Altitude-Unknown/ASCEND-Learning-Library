@@ -25,6 +25,7 @@
     {
       "group": "rc",
       "name": "Altitude Unknown RC Configurator",
+      "icon": "/assets/software/rc-configurator.png",
       "summary": "Set up transmitter models and instructor/student options, and update firmware on the transmitter, the receiver, and the ASCEND flight controller, including a newly built flight controller with a blank chip.",
       "platforms": ["Windows x64", "macOS (Apple Silicon)", "Raspberry Pi (64-bit)"],
       "download": "https://github.com/Altitude-Unknown/RC-Airplane/releases/latest",
@@ -35,6 +36,7 @@
       "group": "rc",
       "kind": "Ground control station",
       "name": "ASCEND Flight Control",
+      "icon": "/assets/software/ascend-flight-control.png",
       "status": "Beta",
       "summary": "The ground station made for the ASCEND flight controller: plan and upload missions on a map with satellite imagery, the VFR sectional chart, and FAA airspace layers (TFRs, UAS Facility Maps, controlled airspace), lay out survey grids that take photos by distance, watch a flight with an attitude indicator and the airplane's track, change settings explained in plain English, and run the accelerometer, level, compass, and radio calibrations. The RC Configurator is built in.",
       "platforms": ["Windows x64", "macOS (Apple Silicon)", "Raspberry Pi (64-bit)"],
@@ -46,6 +48,7 @@
     {
       "group": "rc",
       "name": "Flight Lab RC",
+      "icon": "/assets/software/flight-lab-rc.png",
       "summary": "A free RC flight simulator with flying sites, wind, and thermals. Practice with the Altitude Unknown transmitter or a gamepad before flying the trainer.",
       "platforms": ["macOS (Apple Silicon and Intel)", "Windows x64", "Raspberry Pi (64-bit)"],
       "download": "https://github.com/Altitude-Unknown/Flight-Lab-RC/releases/latest",
@@ -80,6 +83,7 @@
     {
       "group": "balloon",
       "name": "YELLOWSTONE Ground Station",
+      "icon": "/assets/software/yellowstone-ground-station.png",
       "summary": "The ground station for YELLOWSTONE, the balloon tracking and flight termination board, which balloon teams use to follow their flight.",
       "platforms": ["macOS", "Windows"],
       "download": "https://github.com/Altitude-Unknown/YELLOWSTONE/releases/latest",
@@ -89,6 +93,7 @@
     {
       "group": "balloon",
       "name": "Flight KML Sectional Overlay",
+      "icon": "/assets/software/flight-kml-sectional-overlay.png",
       "summary": "Draw a balloon flight prediction (KML) on an FAA VFR sectional chart and export the map as PNG or PDF for FAA submissions.",
       "platforms": ["macOS", "Windows"],
       "download": "https://github.com/Altitude-Unknown/Flight-KML-Sectional-Overlay/releases/latest",
@@ -107,6 +112,7 @@
     {
       "group": "builders",
       "name": "ASCEND Board Test",
+      "icon": "/assets/software/ascend-board-test.png",
       "status": "Beta",
       "summary": "Check a newly built or repaired transmitter, receiver, or ASCEND flight controller on the bench. Plug the board in and the app recognizes it, runs every automatic check, and walks you through the rest (sticks, buttons, display, speaker, the transmitter's radio and Bluetooth, servo outputs, GPS fix, the arming button, and the flight controller's LEDs). It ends with a pass/fail list that says what to fix, and keeps a record of every board tested.",
       "platforms": ["macOS (Apple Silicon)", "Windows x64", "Raspberry Pi (64-bit)"],
@@ -117,6 +123,7 @@
     {
       "group": "builders",
       "name": "SAMD21 Bootloader Flasher",
+      "icon": "/assets/software/samd21-bootloader-flasher.png",
       "summary": "Install the Altitude Unknown USB bootloader on new SAMD21 boards (transmitter, receiver, YELLOWSTONE, and BOREALIS) with an Atmel-ICE programmer. Check Board shows which chip and bootloader a board has; Install Bootloader writes, verifies, and protects it. The bootloader lets the board take Arduino uploads over USB and shows a drive you can drop a UF2 file on.",
       "platforms": ["macOS (Apple Silicon)", "Windows x64", "Raspberry Pi (64-bit)"],
       "status": "Beta",
