@@ -18,7 +18,7 @@ platforms:
 - Fixed-Wing UAS
 actionLabel: View latest release on GitHub
 format: ZIP
-version: '2026.12.12.1'
+version: '2026.12.13.1'
 permalink: /resources/transmitter-configurator/
 externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/latest
 related:
@@ -249,7 +249,7 @@ Use this tab to install new firmware on:
 
 - the transmitter (both processors),
 - the receiver: the Receiver V4, or the receiver built into the ASCEND flight controller, which has its own USB connector,
-- the ASCEND flight controller (ArduPlane).
+- the ASCEND flight controller, as an airplane (ArduPlane) or a quadcopter (ArduCopter).
 
 The configurator downloads firmware from the latest Altitude Unknown release on GitHub and checks each file against its published checksum before writing it.
 
@@ -275,7 +275,8 @@ The configurator downloads firmware from the latest Altitude Unknown release on 
 | **Transmitter — both processors (recommended)** | Updating a transmitter. This keeps the M0 and ESP32-C3 matched |
 | **Transmitter M0 only** / **Transmitter ESP32-C3 only** | Only when the release notes say the other processor did not change |
 | **Receiver (Rx V4 or ASCEND flight controller built-in receiver)** | Updating a receiver |
-| **Flight controller (ArduPlane)** | Updating the ASCEND flight controller |
+| **Flight controller — airplane (ArduPlane)** | Updating the ASCEND flight controller in an airplane |
+| **Flight controller — quadcopter (ArduCopter)** | Updating the ASCEND flight controller in a quad, or turning it into one |
 
 4. Scroll down and select the USB port for each part you are updating:
    - **Transmitter M0 or receiver USB port**: the transmitter's M0 connector, or the receiver's USB connector.
@@ -291,16 +292,16 @@ If automatic update mode fails, the **Connection guide** box gives the manual me
 - **ESP32-C3:** hold **BOOT**, tap **RESET**, release **BOOT**, then try again.
 - **Flight controller:** unplug and reconnect its USB cable, then try again. If the receiver's USB is also plugged in and the flight controller doesn't appear, unplug and reconnect both.
 
-The flight controller update checks which board is connected and only writes firmware built for it. It keeps your parameters and calibrations. Use only the configurator to update the ASCEND flight controller, not the firmware pages in QGroundControl or Mission Planner.
+The flight controller update checks which board is connected and only writes firmware built for it. Updating the same kind of firmware keeps your parameters and calibrations. **Changing a board from airplane to quad firmware, or back, erases them**: save a backup in ASCEND Flight Control first (**All Parameters → Save Backup…**), then redo the calibrations. The quad firmware is bench-tested but has not flown yet. Use only the configurator to update the ASCEND flight controller, not the firmware pages in QGroundControl or Mission Planner.
 
 <h3 id="set-up-a-newly-built-flight-controller">Set up a newly built flight controller</h3>
 
 A new ASCEND flight controller has a blank chip, so it doesn't appear as a serial port. The configurator can set it up from scratch:
 
 1. Connect the flight controller's USB. Hold **BOOT**, press and release **RESET**, then release **BOOT**.
-2. Choose **Flight controller (ArduPlane)**, click **Check GitHub**, then **Refresh Ports**.
+2. Choose **Flight controller — airplane (ArduPlane)** (or **Flight controller — quadcopter (ArduCopter)** for a quad), click **Check GitHub**, then **Refresh Ports**.
 3. In **Flight controller USB port**, choose **Blank flight controller (STM32 USB DFU)** and click **Download and Flash Latest**.
-4. When the status line asks, press **RESET** once without holding BOOT. The configurator then writes ArduPlane.
+4. When the status line asks, press **RESET** once without holding BOOT. The configurator then writes the firmware you chose.
 
 The configurator writes the flight controller's bootloader, checks it, and then writes ArduPlane the same way as a normal update. It writes nothing if the chip already has firmware or if more than one blank board is connected. Then calibrate the board as described in the [Flight Controller V4 Setup Guide](/resources/flight-controller-v4-setup/).
 
@@ -354,6 +355,7 @@ If the status says the command is not supported, update the transmitter firmware
 
 ## Recent releases
 
+- **Quad firmware** (2026.12.13.1). Choose **Flight controller — quadcopter (ArduCopter)** in the Firmware Update tab to install the latest ASCEND quad firmware. It is bench-tested but has not flown yet. Changing a board between airplane and quad erases its parameters, and the configurator warns you first.
 - **Quad models** (2026.12.12.1). **New Quad** makes a model for a quadcopter whose flight controller does the mixing: trims, subtrim, the aileron-rudder mix and mode-linked rates are off, so the sticks always center. **D10** toggles CH5 and **D7** toggles CH6, as on the airplane. Update the transmitter M0 firmware before saving a Quad model.
 - **CH5 and CH6 toggle by default** (2026.12.11.5). The Trainer model and new models set **D10** to toggle channel 5 and **D7** to toggle channel 6, with FBWA at CH5 low and full surface rates. For buddy-box training, set the instructor's **D10 / Trainer** back to **Trainer**.
 - **Role set right after an update** (2026.12.11.4). Updating both transmitter processors now flashes the ESP32 first, so the transmitter's role is set straight away instead of asking you to switch the transmitter off and on.

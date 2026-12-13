@@ -18,7 +18,7 @@ platforms:
 - Fixed-Wing UAS
 actionLabel: Download from GitHub
 format: ZIP
-version: '2026.12.12.1'
+version: '2026.12.13.1'
 permalink: /resources/ascend-flight-control/
 externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/latest
 related:
@@ -376,6 +376,7 @@ When the configurator updates the flight controller's firmware, ASCEND Flight Co
 
 ## Recent releases
 
+- **Install the quad firmware** (2026.12.13.1). **Quad → Firmware** explains the steps and opens the quad firmware update in the **RC Configurator** tab, which now offers **Flight controller — quadcopter (ArduCopter)** next to the airplane firmware. Before a board changes between airplane and quad, the app says which firmware it runs and warns that its parameters will be erased. The quad firmware is bench-tested but has not flown yet.
 - **Quadcopter support** (2026.12.12.1). When a quad running ArduCopter connects, the app switches to quad mode: Copter settings, a Calibration tab worded for a quad, and a new **Quad** tab with a motor order diagram and props-off motor test, guided ESC calibration, motor spin setup and Quad Settings. Missions uploaded to a quad use ground speed, hold time at waypoints and a straight-up takeoff. Quad support is bench-tested but has not flown yet.
 - **CH5 and CH6 toggle by default** (2026.12.11.5). In the **RC Configurator** tab, the Trainer model and new models toggle channel 5 and channel 6 from the D10 and D7 buttons, with FBWA at CH5 low and full surface rates.
 - **Role set right after an update** (2026.12.11.4). In the **RC Configurator** tab, updating both transmitter processors sets the transmitter's role straight away.
