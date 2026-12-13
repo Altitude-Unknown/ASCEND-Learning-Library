@@ -18,7 +18,7 @@ platforms:
 - Fixed-Wing UAS
 actionLabel: View latest release on GitHub
 format: ZIP
-version: '2026.12.11.5'
+version: '2026.12.12.1'
 permalink: /resources/transmitter-configurator/
 externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/latest
 related:
@@ -354,6 +354,7 @@ If the status says the command is not supported, update the transmitter firmware
 
 ## Recent releases
 
+- **Quad models** (2026.12.12.1). **New Quad** makes a model for a quadcopter whose flight controller does the mixing: trims, subtrim, the aileron-rudder mix and mode-linked rates are off, so the sticks always center. **D10** toggles CH5 and **D7** toggles CH6, as on the airplane. Update the transmitter M0 firmware before saving a Quad model.
 - **CH5 and CH6 toggle by default** (2026.12.11.5). The Trainer model and new models set **D10** to toggle channel 5 and **D7** to toggle channel 6, with FBWA at CH5 low and full surface rates. For buddy-box training, set the instructor's **D10 / Trainer** back to **Trainer**.
 - **Role set right after an update** (2026.12.11.4). Updating both transmitter processors now flashes the ESP32 first, so the transmitter's role is set straight away instead of asking you to switch the transmitter off and on.
 - **One release for every app** (2026.12.11.3). The RC Configurator, [ASCEND Flight Control](/resources/ascend-flight-control/) and the ASCEND Board Test now come in the same release with the same version number. The configurator itself is unchanged from 2026.12.11.2.
