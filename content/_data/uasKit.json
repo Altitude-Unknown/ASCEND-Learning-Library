@@ -18,7 +18,7 @@
       "items": [
         { "name": "Flite Test Radial 2218 brushless motor", "detail": "1180 kV", "use": "The flight motor for the ASCEND Trainer Airplane.", "qty": 1, "photo": "motor.jpg", "alt": "A Flite Test Radial 2218B 1180 kV motor in its cardboard box." },
         { "name": "Flite Test 40 A speed controller (ESC)", "detail": "With XT-60 connector", "use": "Drives the motor.", "qty": 1, "photo": "esc.jpg", "alt": "A Flite Test electronic speed controller in its foil retail bag." },
-        { "name": "Slow-fly propellers", "detail": "9 × 4.7, 25 CW and 25 CCW", "use": "Train with these. They don't break as easily. Mike flies only slow-fly props.", "qty": 50, "photo": "slow-fly-props.jpg", "alt": "Bagged black Gemfan 9047 slow-fly propellers, with two loose propellers and their adapter rings above them." },
+        { "name": "Slow-fly propellers", "detail": "9 × 4.7, 25 CW and 25 CCW", "use": "Train with these. They don't break as easily.", "qty": 50, "photo": "slow-fly-props.jpg", "alt": "Bagged black Gemfan 9047 slow-fly propellers, with two loose propellers and their adapter rings above them." },
         { "name": "HQProp propellers", "detail": "10 × 4.5", "use": "Stiffer props for advanced pilots. More thrust, but they break easily.", "qty": 2, "photo": "prop-10x4-5.jpg", "alt": "A black two-blade HQProp propeller in a clear bag." }
       ]
     },
