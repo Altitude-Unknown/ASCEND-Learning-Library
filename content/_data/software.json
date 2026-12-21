@@ -87,6 +87,11 @@
       "summary": "The ground station for YELLOWSTONE, the balloon tracking and flight termination board, which balloon teams use to follow their flight.",
       "platforms": ["macOS", "Windows"],
       "download": "https://github.com/Altitude-Unknown/YELLOWSTONE/releases/latest",
+      "prerelease": {
+        "label": "Try the pre-release",
+        "url": "https://github.com/Altitude-Unknown/YELLOWSTONE/releases/tag/yellowstone-v0.1.11"
+      },
+      "note": "Pre-release v0.1.11 adds board pairing and a more reliable cutdown, but it has not been flight-tested yet. It only works with the December 2026 firmware on all four boards (airborne, ground, SHERPA, and ICARUS). Download latest gets the tested version.",
       "guide": "/resources/yellowstone-guide/",
       "source": "https://github.com/Altitude-Unknown/YELLOWSTONE"
     },
