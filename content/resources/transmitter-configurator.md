@@ -18,7 +18,7 @@ platforms:
 - Fixed-Wing UAS
 actionLabel: View latest release on GitHub
 format: ZIP
-version: '2026.12.13.1'
+version: '2026.12.21.1'
 permalink: /resources/transmitter-configurator/
 externalUrl: https://github.com/Altitude-Unknown/RC-Airplane/releases/latest
 related:
