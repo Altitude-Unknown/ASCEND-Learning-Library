@@ -28,6 +28,12 @@ test('Software page lists every app with current download links', async ({page})
    } else {
     await expect(download).toHaveCount(0);
    }
+   // A pre-release link points to one specific GitHub release, never "latest".
+   const prerelease = app.prerelease ? card.getByRole('link', {name: new RegExp('^' + app.prerelease.label)}) : null;
+   if (app.prerelease) {
+    expect(app.prerelease.url).toMatch(/^https:\/\/github\.com\/Altitude-Unknown\/[^/]+\/releases\/tag\/[\w.-]+$/);
+    await expect(prerelease).toHaveAttribute('href', app.prerelease.url);
+   }
    // Altitude Unknown apps show their color-coded app icon; third-party apps don't have one.
    const icon = card.locator('img.software-icon');
    if (app.icon) {
