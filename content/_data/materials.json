@@ -488,8 +488,8 @@
     "source": "RC-Airplanes/Trainer-Airplane/64D_TPU_Parts/Fuselag.stl",
     "filename": "Fuselag.stl",
     "format": "STL",
-    "bytes": 229484,
-    "sha256": "05742993e0df3044c8c83bfae7657f039471a8355e12aa80026386c5a655eacc",
+    "bytes": 179284,
+    "sha256": "16347360c30f23fa55c61903f569975e8fba6c7813747ec39e183a551e7ad627",
     "localPath": "downloads/imported/rc-airplanes-trainer-airplane-64d-tpu-parts-fuselag.stl",
     "hostedLocally": true,
     "publicUrl": ""
@@ -583,17 +583,6 @@
     "publicUrl": ""
   },
   {
-    "id": "rc-airplanes-trainer-airplane-fusion-parts-fuselag",
-    "source": "RC-Airplanes/Trainer-Airplane/Fusion_Parts/Fuselag.f3z",
-    "filename": "Fuselag.f3z",
-    "format": "F3Z",
-    "bytes": 3037468,
-    "sha256": "208c1352fbfd689425072142d932d693bda9774438cbbc847f7b4a61357b25ad",
-    "localPath": "downloads/imported/rc-airplanes-trainer-airplane-fusion-parts-fuselag.f3z",
-    "hostedLocally": true,
-    "publicUrl": ""
-  },
-  {
     "id": "rc-airplanes-trainer-airplane-fusion-parts-fuselage-lid",
     "source": "RC-Airplanes/Trainer-Airplane/Fusion_Parts/Fuselage-Lid.f3d",
     "filename": "Fuselage-Lid.f3d",
@@ -601,6 +590,17 @@
     "bytes": 324900,
     "sha256": "8e54055761757113abf758576e23e0c1bcbf83aedad46f3a2be3c936053958a7",
     "localPath": "downloads/imported/rc-airplanes-trainer-airplane-fusion-parts-fuselage-lid.f3d",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
+    "id": "rc-airplanes-trainer-airplane-fusion-parts-fuselage",
+    "source": "RC-Airplanes/Trainer-Airplane/Fusion_Parts/Fuselage.f3d",
+    "filename": "Fuselage.f3d",
+    "format": "F3D",
+    "bytes": 382300,
+    "sha256": "1c324ecfe1b19fdfabe08188fa46630a6b7d6ed3527add8876596bedd3e0f325",
+    "localPath": "downloads/imported/rc-airplanes-trainer-airplane-fusion-parts-fuselage.f3d",
     "hostedLocally": true,
     "publicUrl": ""
   },
@@ -929,7 +929,7 @@
     "filename": "Fuselage.step",
     "format": "STEP",
     "bytes": 251260,
-    "sha256": "434b0bd3d595e278ed0c3447b94d76ce2f91d6160bb8fdbc700eba83aa617cf9",
+    "sha256": "5c5212c3aaed449e4744bbdfc7bda9bcf44df52892a49df406b0591b4c25584c",
     "localPath": "downloads/imported/rc-airplanes-trainer-airplane-step-parts-fuselage.step",
     "hostedLocally": true,
     "publicUrl": ""

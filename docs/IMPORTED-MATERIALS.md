@@ -4,6 +4,10 @@ The intake folder is `ASCEND-Materials/` inside this repository. It is preserved
 unchanged and ignored by Git. Back it up independently. The provided
 `ASCEND_Logo_v2.jpg` is copied unchanged to `public/assets/ascend-logo.jpg`.
 
+## Trainer fuselage STL, STEP and Fusion file — December 30
+
+The contributor supplied a new fuselage STL and STEP, replaced in place (same filenames and URLs; the STL keeps the published name `Fuselag.stl`). The STL is a revised shape: a closed mesh whose coordinates match the STEP, which the previous STL did not. It is also exported in a different axis orientation from the previous STL, so check how it sits on the print bed when slicing. The STEP differs from the November 28 file only in its export timestamp. The contributor also supplied `Fuselage.f3d`, which replaces the `Fuselag.f3z` archive; old URLs redirect (301) to it. Its solid contains every vertex of the STEP, and its entries (including Zstandard-compressed ones) contain no names, emails or local paths. The previous files are kept in `editorial/intake/retired/trainer-fuselage-before-2026-12-30/` (git-ignored).
+
 ## Trainer parts replaced with the current design set — November 14
 
 The contributor's updated set in `ASCEND-Airplane/` (16 Fusion files and 16 STLs, not tracked) is now the trainer's complete published set. `ASCEND-Materials/RC-Airplanes/Trainer-Airplane/` was made to match it exactly (checked by SHA-256), then `import-materials.py` was run. The previous intake folder is kept in `editorial/intake/retired/trainer-airplane-before-2026-11-14/` (git-ignored).
