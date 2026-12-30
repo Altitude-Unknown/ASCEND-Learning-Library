@@ -79,6 +79,9 @@ description. Changes from the printed chapter:
   files (`build-032-b`, `build-043-b`, `build-066-b`); the uncropped uses keep
   the full photo (`build-043-c`, `build-126-b`). Any future re-import must apply
   Word's crops.
+- **Photo rotation (December 29):** `build-025`, `build-032`, `build-032-b`,
+  `build-039`, `build-046`, and `build-054` are rotated so the wing is horizontal
+  and the handwriting reads upright. Any future re-import must keep this.
 
 - STL and tail DXF links point to the site’s trainer files, not Google Drive.
   The V-tail DXF has no site copy and still links to Google Drive.
