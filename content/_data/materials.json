@@ -488,8 +488,8 @@
     "source": "RC-Airplanes/Trainer-Airplane/64D_TPU_Parts/Fuselag.stl",
     "filename": "Fuselag.stl",
     "format": "STL",
-    "bytes": 229484,
-    "sha256": "05742993e0df3044c8c83bfae7657f039471a8355e12aa80026386c5a655eacc",
+    "bytes": 179284,
+    "sha256": "16347360c30f23fa55c61903f569975e8fba6c7813747ec39e183a551e7ad627",
     "localPath": "downloads/imported/rc-airplanes-trainer-airplane-64d-tpu-parts-fuselag.stl",
     "hostedLocally": true,
     "publicUrl": ""
@@ -929,7 +929,7 @@
     "filename": "Fuselage.step",
     "format": "STEP",
     "bytes": 251260,
-    "sha256": "434b0bd3d595e278ed0c3447b94d76ce2f91d6160bb8fdbc700eba83aa617cf9",
+    "sha256": "5c5212c3aaed449e4744bbdfc7bda9bcf44df52892a49df406b0591b4c25584c",
     "localPath": "downloads/imported/rc-airplanes-trainer-airplane-step-parts-fuselage.step",
     "hostedLocally": true,
     "publicUrl": ""
