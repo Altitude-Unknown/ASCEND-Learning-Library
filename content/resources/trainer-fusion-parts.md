@@ -12,7 +12,7 @@ audience:
 - Faculty Mentors
 - Pod Leads
 assetIds:
-- rc-airplanes-trainer-airplane-fusion-parts-fuselag
+- rc-airplanes-trainer-airplane-fusion-parts-fuselage
 - rc-airplanes-trainer-airplane-fusion-parts-fuselage-lid
 - rc-airplanes-trainer-airplane-fusion-parts-nose
 - rc-airplanes-trainer-airplane-fusion-parts-servo
@@ -29,7 +29,7 @@ assetIds:
 - rc-airplanes-trainer-airplane-fusion-parts-empanage-clip-v-tail-30
 - rc-airplanes-trainer-airplane-fusion-parts-empannage-clip-v-tail-45
 - rc-airplanes-trainer-airplane-fusion-parts-empannage-clip-v-tail-45-foam
-updated: '2026-11-28'
+updated: '2026-12-30'
 format: F3D
 related:
 - trainer-build-instructions
@@ -51,10 +51,10 @@ platforms:
 
 These are the editable Autodesk Fusion designs behind the trainer's printed parts. Open them in Fusion to change a part, then export a new STL for printing. If you only want to print the parts as designed, use the ready-made [64D TPU](/resources/trainer-tpu-parts/) and [PETG](/resources/trainer-petg-parts/) STL files instead. If your team uses a CAD program other than Fusion, download the [STEP part files](/resources/trainer-step-parts/).
 
-- **Fuselage, lid, and nose:** the fuselage (`Fuselag.f3z` archive), the fuselage lid, and the nose (`Nose.f3z` archive).
+- **Fuselage, lid, and nose:** the fuselage (`Fuselage.f3d`), the fuselage lid, and the nose (`Nose.f3z` archive).
 - **Motor and servos:** the motor mount and nut, a wrench for tightening the nut (`motor-mount-nut-wrench.f3d`), the servo mount, and the control horn.
 - **Bench test cradle:** `Test-Mount.f3d`, which holds the airplane for motor tests. See the [bench test cradle](/resources/trainer-bench-test-cradle/) page.
 - **Wing:** the wing support and the front and rear wing-band clips.
 - **Tail:** empennage clips for the foam tail, the 3 mm plywood tail, and V-tails at 30° and 45° (including a 45° foam version).
 
-The designs were updated on November 14, 2026; the earlier canopies, stretched fuselage, 2 mm plywood clips and the `AU-Assembly.f3z` archive were retired. These downloads preserve the original file contents and filenames. Visit the [aircraft project page](/uas/trainer-airplane/) for the related components.
+The designs were updated on November 14, 2026; the earlier canopies, stretched fuselage, 2 mm plywood clips and the `AU-Assembly.f3z` archive were retired. The fuselage design was replaced with a revised version on December 30, 2026. These downloads preserve the original file contents and filenames. Visit the [aircraft project page](/uas/trainer-airplane/) for the related components.

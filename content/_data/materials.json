@@ -583,17 +583,6 @@
     "publicUrl": ""
   },
   {
-    "id": "rc-airplanes-trainer-airplane-fusion-parts-fuselag",
-    "source": "RC-Airplanes/Trainer-Airplane/Fusion_Parts/Fuselag.f3z",
-    "filename": "Fuselag.f3z",
-    "format": "F3Z",
-    "bytes": 3037468,
-    "sha256": "208c1352fbfd689425072142d932d693bda9774438cbbc847f7b4a61357b25ad",
-    "localPath": "downloads/imported/rc-airplanes-trainer-airplane-fusion-parts-fuselag.f3z",
-    "hostedLocally": true,
-    "publicUrl": ""
-  },
-  {
     "id": "rc-airplanes-trainer-airplane-fusion-parts-fuselage-lid",
     "source": "RC-Airplanes/Trainer-Airplane/Fusion_Parts/Fuselage-Lid.f3d",
     "filename": "Fuselage-Lid.f3d",
@@ -601,6 +590,17 @@
     "bytes": 324900,
     "sha256": "8e54055761757113abf758576e23e0c1bcbf83aedad46f3a2be3c936053958a7",
     "localPath": "downloads/imported/rc-airplanes-trainer-airplane-fusion-parts-fuselage-lid.f3d",
+    "hostedLocally": true,
+    "publicUrl": ""
+  },
+  {
+    "id": "rc-airplanes-trainer-airplane-fusion-parts-fuselage",
+    "source": "RC-Airplanes/Trainer-Airplane/Fusion_Parts/Fuselage.f3d",
+    "filename": "Fuselage.f3d",
+    "format": "F3D",
+    "bytes": 382300,
+    "sha256": "1c324ecfe1b19fdfabe08188fa46630a6b7d6ed3527add8876596bedd3e0f325",
+    "localPath": "downloads/imported/rc-airplanes-trainer-airplane-fusion-parts-fuselage.f3d",
     "hostedLocally": true,
     "publicUrl": ""
   },
