@@ -29,7 +29,7 @@ assetIds:
 - rc-airplanes-trainer-airplane-fusion-parts-empanage-clip-v-tail-30
 - rc-airplanes-trainer-airplane-fusion-parts-empannage-clip-v-tail-45
 - rc-airplanes-trainer-airplane-fusion-parts-empannage-clip-v-tail-45-foam
-updated: '2026-12-30'
+updated: '2026-12-31'
 format: F3D
 related:
 - trainer-build-instructions
@@ -57,4 +57,4 @@ These are the editable Autodesk Fusion designs behind the trainer's printed part
 - **Wing:** the wing support and the front and rear wing-band clips.
 - **Tail:** empennage clips for the foam tail, the 3 mm plywood tail, and V-tails at 30° and 45° (including a 45° foam version).
 
-The designs were updated on November 14, 2026; the earlier canopies, stretched fuselage, 2 mm plywood clips and the `AU-Assembly.f3z` archive were retired. The fuselage design was replaced with a revised version on December 30, 2026. These downloads preserve the original file contents and filenames. Visit the [aircraft project page](/uas/trainer-airplane/) for the related components.
+The designs were updated on November 14, 2026; the earlier canopies, stretched fuselage, 2 mm plywood clips and the `AU-Assembly.f3z` archive were retired. The fuselage design was replaced with a revised version on December 30, 2026. It does not yet include the December 31 change that moved the four mounting holes in the electronics floor; for that version, use the [fuselage STL](/resources/trainer-tpu-parts/) or [STEP file](/resources/trainer-step-parts/). These downloads preserve the original file contents and filenames. Visit the [aircraft project page](/uas/trainer-airplane/) for the related components.

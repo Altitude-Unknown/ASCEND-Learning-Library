@@ -4,6 +4,10 @@ The intake folder is `ASCEND-Materials/` inside this repository. It is preserved
 unchanged and ignored by Git. Back it up independently. The provided
 `ASCEND_Logo_v2.jpg` is copied unchanged to `public/assets/ascend-logo.jpg`.
 
+## Trainer fuselage STL and STEP — December 31
+
+The contributor supplied a revised fuselage STL and STEP, replaced in place (same filenames and URLs). The four mounting holes in the electronics floor moved (lengthwise spacing 56.9 mm to 60.0 mm); the overall size and position are unchanged, and the STL is a closed mesh that matches the STEP. The Fusion file was not replaced: the supplied `Fuselage.f3z` is 26.2 MiB, over the Pages limit, because it includes a linked flight controller board model. `Fuselage.f3d` is still the December 30 version until a file without that link is supplied. The previous STL and STEP are kept in `editorial/intake/retired/trainer-fuselage-before-2026-12-31/` (git-ignored).
+
 ## Trainer fuselage STL, STEP and Fusion file — December 30
 
 The contributor supplied a new fuselage STL and STEP, replaced in place (same filenames and URLs; the STL keeps the published name `Fuselag.stl`). The STL is a revised shape: a closed mesh whose coordinates match the STEP, which the previous STL did not. It is also exported in a different axis orientation from the previous STL, so check how it sits on the print bed when slicing. The STEP differs from the November 28 file only in its export timestamp. The contributor also supplied `Fuselage.f3d`, which replaces the `Fuselag.f3z` archive; old URLs redirect (301) to it. Its solid contains every vertex of the STEP, and its entries (including Zstandard-compressed ones) contain no names, emails or local paths. The previous files are kept in `editorial/intake/retired/trainer-fuselage-before-2026-12-30/` (git-ignored).

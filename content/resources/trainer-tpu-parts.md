@@ -15,7 +15,7 @@ assetIds:
 - rc-airplanes-trainer-airplane-64d-tpu-parts-fuselag
 - rc-airplanes-trainer-airplane-64d-tpu-parts-nose
 - rc-airplanes-trainer-airplane-64d-tpu-parts-servo
-updated: '2026-12-30'
+updated: '2026-12-31'
 format: STL
 related:
 - trainer-build-instructions
@@ -39,4 +39,4 @@ Three trainer parts printed in 64D TPU, the flexible filament used where a part 
 
 The trainer's other printed parts, including the fuselage lid and the tail clips, are printed in [PETG](/resources/trainer-petg-parts/). Editable versions of every part are in the [Fusion part designs](/resources/trainer-fusion-parts/) and, for other CAD programs, the [STEP part files](/resources/trainer-step-parts/).
 
-The trainer parts were updated to the current designs on November 14, 2026. The earlier canopies, stretched fuselage, servo brackets, landing gear and 2 mm plywood tail clips were retired. The fuselage STL was replaced with a revised version on December 30, 2026. These downloads preserve the original file contents and filenames. Visit the [aircraft project page](/uas/trainer-airplane/) for the related components.
+The trainer parts were updated to the current designs on November 14, 2026. The earlier canopies, stretched fuselage, servo brackets, landing gear and 2 mm plywood tail clips were retired. The fuselage STL was last revised on December 31, 2026, when the four mounting holes in the electronics floor moved. These downloads preserve the original file contents and filenames. Visit the [aircraft project page](/uas/trainer-airplane/) for the related components.
