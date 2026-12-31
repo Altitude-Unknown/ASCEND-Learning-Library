@@ -29,7 +29,7 @@ assetIds:
 - rc-airplanes-trainer-airplane-step-parts-empanage-clip-v-tail-30
 - rc-airplanes-trainer-airplane-step-parts-empannage-clip-v-tail-45
 - rc-airplanes-trainer-airplane-step-parts-empannage-clip-v-tail-45-foam
-updated: '2026-11-28'
+updated: '2026-12-31'
 format: STEP
 related:
 - trainer-fusion-parts
@@ -59,4 +59,4 @@ Each file holds one part as a solid body, in millimeters. A STEP file keeps the 
 - **Wing:** `wind-support-V2.step` (wing support), `wing-band-clip-front.step`, and `Wind-band-clip-rear.step`.
 - **Tail:** empennage clips for the foam tail (`empanage-clip-foam-tail.step`), the 3 mm plywood tail (`empanage-clip-3mm-ply.step`), and V-tails at 30° (`empanage-clip-v-tail-30.step`) and 45° (`Empannage-clip-v-tail-45.step`, plus `Empannage-clip-v-tail-45-foam.step` for a foam tail).
 
-The files were exported from the current Fusion designs on November 28, 2026. If you only want to print the parts as designed, use the ready-made [64D TPU](/resources/trainer-tpu-parts/) and [PETG](/resources/trainer-petg-parts/) STL files. These downloads preserve the original file contents and filenames. Visit the [aircraft project page](/uas/trainer-airplane/) for the related components.
+The files were exported from the Fusion designs on November 28, 2026, except the fuselage, which was revised on December 31, 2026. If you only want to print the parts as designed, use the ready-made [64D TPU](/resources/trainer-tpu-parts/) and [PETG](/resources/trainer-petg-parts/) STL files. These downloads preserve the original file contents and filenames. Visit the [aircraft project page](/uas/trainer-airplane/) for the related components.
